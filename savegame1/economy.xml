@@ -1,0 +1,2842 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<economy>
+    <greatDemands>
+        <greatDemand uniqueId="placeableebb9ee370dc3b73e44af873cf07d5076" fillTypeName="BARLEY" demandMultiplier="1.400000" demandStartDay="31" demandStartHour="9" demandDuration="18" isRunning="false" isValid="true"/>
+        <greatDemand uniqueId="sellingStationTrain01" fillTypeName="SEEDS" demandMultiplier="1.100000" demandStartDay="32" demandStartHour="7" demandDuration="18" isRunning="false" isValid="true"/>
+    </greatDemands>
+    <fillTypes>
+        <fillType fillType="UNKNOWN"/>
+        <fillType fillType="WHEAT" totalAmount="4147">
+            <history>
+                <period period="EARLY_SPRING">347</period>
+                <period period="MID_SPRING">348</period>
+                <period period="LATE_SPRING">324</period>
+                <period period="EARLY_SUMMER">300</period>
+                <period period="MID_SUMMER">276</period>
+                <period period="LATE_SUMMER">272</period>
+                <period period="EARLY_AUTUMN">336</period>
+                <period period="MID_AUTUMN">352</period>
+                <period period="LATE_AUTUMN">374</period>
+                <period period="EARLY_WINTER">396</period>
+                <period period="MID_WINTER">388</period>
+                <period period="LATE_WINTER">348</period>
+            </history>
+        </fillType>
+        <fillType fillType="BARLEY" totalAmount="4271">
+            <history>
+                <period period="EARLY_SPRING">321</period>
+                <period period="MID_SPRING">323</period>
+                <period period="LATE_SPRING">304</period>
+                <period period="EARLY_SUMMER">279</period>
+                <period period="MID_SUMMER">257</period>
+                <period period="LATE_SUMMER">255</period>
+                <period period="EARLY_AUTUMN">307</period>
+                <period period="MID_AUTUMN">324</period>
+                <period period="LATE_AUTUMN">343</period>
+                <period period="EARLY_WINTER">366</period>
+                <period period="MID_WINTER">359</period>
+                <period period="LATE_WINTER">321</period>
+            </history>
+        </fillType>
+        <fillType fillType="OAT" totalAmount="755">
+            <history>
+                <period period="EARLY_SPRING">553</period>
+                <period period="MID_SPRING">549</period>
+                <period period="LATE_SPRING">510</period>
+                <period period="EARLY_SUMMER">472</period>
+                <period period="MID_SUMMER">433</period>
+                <period period="LATE_SUMMER">429</period>
+                <period period="EARLY_AUTUMN">533</period>
+                <period period="MID_AUTUMN">558</period>
+                <period period="LATE_AUTUMN">594</period>
+                <period period="EARLY_WINTER">631</period>
+                <period period="MID_WINTER">618</period>
+                <period period="LATE_WINTER">553</period>
+            </history>
+        </fillType>
+        <fillType fillType="CANOLA" totalAmount="6708">
+            <history>
+                <period period="EARLY_SPRING">628</period>
+                <period period="MID_SPRING">582</period>
+                <period period="LATE_SPRING">538</period>
+                <period period="EARLY_SUMMER">494</period>
+                <period period="MID_SUMMER">494</period>
+                <period period="LATE_SUMMER">537</period>
+                <period period="EARLY_AUTUMN">658</period>
+                <period period="MID_AUTUMN">671</period>
+                <period period="LATE_AUTUMN">713</period>
+                <period period="EARLY_WINTER">700</period>
+                <period period="MID_WINTER">627</period>
+                <period period="LATE_WINTER">627</period>
+            </history>
+        </fillType>
+        <fillType fillType="SORGHUM" totalAmount="6508">
+            <history>
+                <period period="EARLY_SPRING">462</period>
+                <period period="MID_SPRING">422</period>
+                <period period="LATE_SPRING">380</period>
+                <period period="EARLY_SUMMER">350</period>
+                <period period="MID_SUMMER">335</period>
+                <period period="LATE_SUMMER">345</period>
+                <period period="EARLY_AUTUMN">405</period>
+                <period period="MID_AUTUMN">431</period>
+                <period period="LATE_AUTUMN">478</period>
+                <period period="EARLY_WINTER">509</period>
+                <period period="MID_WINTER">522</period>
+                <period period="LATE_WINTER">499</period>
+            </history>
+        </fillType>
+        <fillType fillType="SUNFLOWER" totalAmount="6660">
+            <history>
+                <period period="EARLY_SPRING">796</period>
+                <period period="MID_SPRING">745</period>
+                <period period="LATE_SPRING">636</period>
+                <period period="EARLY_SUMMER">594</period>
+                <period period="MID_SUMMER">640</period>
+                <period period="LATE_SUMMER">681</period>
+                <period period="EARLY_AUTUMN">741</period>
+                <period period="MID_AUTUMN">735</period>
+                <period period="LATE_AUTUMN">569</period>
+                <period period="EARLY_WINTER">437</period>
+                <period period="MID_WINTER">655</period>
+                <period period="LATE_WINTER">813</period>
+            </history>
+        </fillType>
+        <fillType fillType="SOYBEAN" totalAmount="2796">
+            <history>
+                <period period="EARLY_SPRING">801</period>
+                <period period="MID_SPRING">861</period>
+                <period period="LATE_SPRING">1011</period>
+                <period period="EARLY_SUMMER">1205</period>
+                <period period="MID_SUMMER">1094</period>
+                <period period="LATE_SUMMER">817</period>
+                <period period="EARLY_AUTUMN">632</period>
+                <period period="MID_AUTUMN">611</period>
+                <period period="LATE_AUTUMN">637</period>
+                <period period="EARLY_WINTER">631</period>
+                <period period="MID_WINTER">521</period>
+                <period period="LATE_WINTER">622</period>
+            </history>
+        </fillType>
+        <fillType fillType="MAIZE" totalAmount="3966">
+            <history>
+                <period period="EARLY_SPRING">420</period>
+                <period period="MID_SPRING">398</period>
+                <period period="LATE_SPRING">407</period>
+                <period period="EARLY_SUMMER">468</period>
+                <period period="MID_SUMMER">438</period>
+                <period period="LATE_SUMMER">353</period>
+                <period period="EARLY_AUTUMN">271</period>
+                <period period="MID_AUTUMN">245</period>
+                <period period="LATE_AUTUMN">281</period>
+                <period period="EARLY_WINTER">433</period>
+                <period period="MID_WINTER">445</period>
+                <period period="LATE_WINTER">392</period>
+            </history>
+        </fillType>
+        <fillType fillType="POTATO" totalAmount="22341">
+            <history>
+                <period period="EARLY_SPRING">216</period>
+                <period period="MID_SPRING">205</period>
+                <period period="LATE_SPRING">202</period>
+                <period period="EARLY_SUMMER">214</period>
+                <period period="MID_SUMMER">220</period>
+                <period period="LATE_SUMMER">222</period>
+                <period period="EARLY_AUTUMN">235</period>
+                <period period="MID_AUTUMN">240</period>
+                <period period="LATE_AUTUMN">251</period>
+                <period period="EARLY_WINTER">248</period>
+                <period period="MID_WINTER">236</period>
+                <period period="LATE_WINTER">225</period>
+            </history>
+        </fillType>
+        <fillType fillType="SUGARBEET" totalAmount="179462">
+            <history>
+                <period period="EARLY_SPRING">170</period>
+                <period period="MID_SPRING">161</period>
+                <period period="LATE_SPRING">161</period>
+                <period period="EARLY_SUMMER">170</period>
+                <period period="MID_SUMMER">175</period>
+                <period period="LATE_SUMMER">174</period>
+                <period period="EARLY_AUTUMN">180</period>
+                <period period="MID_AUTUMN">185</period>
+                <period period="LATE_AUTUMN">196</period>
+                <period period="EARLY_WINTER">197</period>
+                <period period="MID_WINTER">188</period>
+                <period period="LATE_WINTER">179</period>
+            </history>
+        </fillType>
+        <fillType fillType="BEETROOT" totalAmount="38380">
+            <history>
+                <period period="EARLY_SPRING">125</period>
+                <period period="MID_SPRING">118</period>
+                <period period="LATE_SPRING">111</period>
+                <period period="EARLY_SUMMER">111</period>
+                <period period="MID_SUMMER">118</period>
+                <period period="LATE_SUMMER">121</period>
+                <period period="EARLY_AUTUMN">124</period>
+                <period period="MID_AUTUMN">127</period>
+                <period period="LATE_AUTUMN">134</period>
+                <period period="EARLY_WINTER">138</period>
+                <period period="MID_WINTER">138</period>
+                <period period="LATE_WINTER">131</period>
+            </history>
+        </fillType>
+        <fillType fillType="CARROT">
+            <history>
+                <period period="EARLY_SPRING">135</period>
+                <period period="MID_SPRING">129</period>
+                <period period="LATE_SPRING">123</period>
+                <period period="EARLY_SUMMER">123</period>
+                <period period="MID_SUMMER">131</period>
+                <period period="LATE_SUMMER">135</period>
+                <period period="EARLY_AUTUMN">130</period>
+                <period period="MID_AUTUMN">134</period>
+                <period period="LATE_AUTUMN">142</period>
+                <period period="EARLY_WINTER">148</period>
+                <period period="MID_WINTER">149</period>
+                <period period="LATE_WINTER">141</period>
+            </history>
+        </fillType>
+        <fillType fillType="PARSNIP">
+            <history>
+                <period period="EARLY_SPRING">134</period>
+                <period period="MID_SPRING">126</period>
+                <period period="LATE_SPRING">120</period>
+                <period period="EARLY_SUMMER">121</period>
+                <period period="MID_SUMMER">127</period>
+                <period period="LATE_SUMMER">129</period>
+                <period period="EARLY_AUTUMN">133</period>
+                <period period="MID_AUTUMN">135</period>
+                <period period="LATE_AUTUMN">141</period>
+                <period period="EARLY_WINTER">147</period>
+                <period period="MID_WINTER">147</period>
+                <period period="LATE_WINTER">140</period>
+            </history>
+        </fillType>
+        <fillType fillType="COTTON" totalAmount="3178">
+            <history>
+                <period period="EARLY_SPRING">1336</period>
+                <period period="MID_SPRING">1283</period>
+                <period period="LATE_SPRING">1286</period>
+                <period period="EARLY_SUMMER">1220</period>
+                <period period="MID_SUMMER">1133</period>
+                <period period="LATE_SUMMER">1079</period>
+                <period period="EARLY_AUTUMN">1255</period>
+                <period period="MID_AUTUMN">1256</period>
+                <period period="LATE_AUTUMN">1261</period>
+                <period period="EARLY_WINTER">1247</period>
+                <period period="MID_WINTER">1262</period>
+                <period period="LATE_WINTER">1359</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICELONGGRAIN">
+            <history>
+                <period period="EARLY_SPRING">504</period>
+                <period period="MID_SPRING">524</period>
+                <period period="LATE_SPRING">541</period>
+                <period period="EARLY_SUMMER">551</period>
+                <period period="MID_SUMMER">556</period>
+                <period period="LATE_SUMMER">545</period>
+                <period period="EARLY_AUTUMN">548</period>
+                <period period="MID_AUTUMN">546</period>
+                <period period="LATE_AUTUMN">543</period>
+                <period period="EARLY_WINTER">530</period>
+                <period period="MID_WINTER">510</period>
+                <period period="LATE_WINTER">502</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICE">
+            <history>
+                <period period="EARLY_SPRING">1047</period>
+                <period period="MID_SPRING">1099</period>
+                <period period="LATE_SPRING">1117</period>
+                <period period="EARLY_SUMMER">1128</period>
+                <period period="MID_SUMMER">1151</period>
+                <period period="LATE_SUMMER">1169</period>
+                <period period="EARLY_AUTUMN">1133</period>
+                <period period="MID_AUTUMN">1126</period>
+                <period period="LATE_AUTUMN">1117</period>
+                <period period="EARLY_WINTER">1093</period>
+                <period period="MID_WINTER">1055</period>
+                <period period="LATE_WINTER">1038</period>
+            </history>
+        </fillType>
+        <fillType fillType="GREENBEAN" totalAmount="15299">
+            <history>
+                <period period="EARLY_SPRING">667</period>
+                <period period="MID_SPRING">673</period>
+                <period period="LATE_SPRING">697</period>
+                <period period="EARLY_SUMMER">711</period>
+                <period period="MID_SUMMER">724</period>
+                <period period="LATE_SUMMER">738</period>
+                <period period="EARLY_AUTUMN">761</period>
+                <period period="MID_AUTUMN">759</period>
+                <period period="LATE_AUTUMN">745</period>
+                <period period="EARLY_WINTER">728</period>
+                <period period="MID_WINTER">708</period>
+                <period period="LATE_WINTER">681</period>
+            </history>
+        </fillType>
+        <fillType fillType="PEA" totalAmount="18077">
+            <history>
+                <period period="EARLY_SPRING">1002</period>
+                <period period="MID_SPRING">1004</period>
+                <period period="LATE_SPRING">1044</period>
+                <period period="EARLY_SUMMER">1054</period>
+                <period period="MID_SUMMER">1044</period>
+                <period period="LATE_SUMMER">1056</period>
+                <period period="EARLY_AUTUMN">1065</period>
+                <period period="MID_AUTUMN">1089</period>
+                <period period="LATE_AUTUMN">1130</period>
+                <period period="EARLY_WINTER">1120</period>
+                <period period="MID_WINTER">1077</period>
+                <period period="LATE_WINTER">1036</period>
+            </history>
+        </fillType>
+        <fillType fillType="SPINACH">
+            <history>
+                <period period="EARLY_SPRING">203</period>
+                <period period="MID_SPRING">205</period>
+                <period period="LATE_SPRING">213</period>
+                <period period="EARLY_SUMMER">220</period>
+                <period period="MID_SUMMER">224</period>
+                <period period="LATE_SUMMER">226</period>
+                <period period="EARLY_AUTUMN">227</period>
+                <period period="MID_AUTUMN">228</period>
+                <period period="LATE_AUTUMN">226</period>
+                <period period="EARLY_WINTER">219</period>
+                <period period="MID_WINTER">214</period>
+                <period period="LATE_WINTER">206</period>
+            </history>
+        </fillType>
+        <fillType fillType="SUGARCANE">
+            <history>
+                <period period="EARLY_SPRING">113</period>
+                <period period="MID_SPRING">117</period>
+                <period period="LATE_SPRING">121</period>
+                <period period="EARLY_SUMMER">123</period>
+                <period period="MID_SUMMER">125</period>
+                <period period="LATE_SUMMER">124</period>
+                <period period="EARLY_AUTUMN">124</period>
+                <period period="MID_AUTUMN">123</period>
+                <period period="LATE_AUTUMN">121</period>
+                <period period="EARLY_WINTER">118</period>
+                <period period="MID_WINTER">114</period>
+                <period period="LATE_WINTER">112</period>
+            </history>
+        </fillType>
+        <fillType fillType="WOOD" totalAmount="20735">
+            <history>
+                <period period="EARLY_SPRING">974</period>
+                <period period="MID_SPRING">963</period>
+                <period period="LATE_SPRING">973</period>
+                <period period="EARLY_SUMMER">982</period>
+                <period period="MID_SUMMER">983</period>
+                <period period="LATE_SUMMER">981</period>
+                <period period="EARLY_AUTUMN">978</period>
+                <period period="MID_AUTUMN">976</period>
+                <period period="LATE_AUTUMN">975</period>
+                <period period="EARLY_WINTER">979</period>
+                <period period="MID_WINTER">979</period>
+                <period period="LATE_WINTER">979</period>
+            </history>
+        </fillType>
+        <fillType fillType="WOODCHIPS">
+            <history>
+                <period period="EARLY_SPRING">355</period>
+                <period period="MID_SPRING">276</period>
+                <period period="LATE_SPRING">214</period>
+                <period period="EARLY_SUMMER">181</period>
+                <period period="MID_SUMMER">167</period>
+                <period period="LATE_SUMMER">177</period>
+                <period period="EARLY_AUTUMN">254</period>
+                <period period="MID_AUTUMN">305</period>
+                <period period="LATE_AUTUMN">409</period>
+                <period period="EARLY_WINTER">500</period>
+                <period period="MID_WINTER">544</period>
+                <period period="LATE_WINTER">468</period>
+            </history>
+        </fillType>
+        <fillType fillType="SUGARBEET_CUT">
+            <history>
+                <period period="EARLY_SPRING">218</period>
+                <period period="MID_SPRING">205</period>
+                <period period="LATE_SPRING">204</period>
+                <period period="EARLY_SUMMER">217</period>
+                <period period="MID_SUMMER">222</period>
+                <period period="LATE_SUMMER">221</period>
+                <period period="EARLY_AUTUMN">235</period>
+                <period period="MID_AUTUMN">241</period>
+                <period period="LATE_AUTUMN">254</period>
+                <period period="EARLY_WINTER">253</period>
+                <period period="MID_WINTER">241</period>
+                <period period="LATE_WINTER">230</period>
+            </history>
+        </fillType>
+        <fillType fillType="SILAGE">
+            <history>
+                <period period="EARLY_SPRING">118</period>
+                <period period="MID_SPRING">119</period>
+                <period period="LATE_SPRING">120</period>
+                <period period="EARLY_SUMMER">120</period>
+                <period period="MID_SUMMER">120</period>
+                <period period="LATE_SUMMER">120</period>
+                <period period="EARLY_AUTUMN">125</period>
+                <period period="MID_AUTUMN">124</period>
+                <period period="LATE_AUTUMN">122</period>
+                <period period="EARLY_WINTER">118</period>
+                <period period="MID_WINTER">118</period>
+                <period period="LATE_WINTER">118</period>
+            </history>
+        </fillType>
+        <fillType fillType="GRASS">
+            <history>
+                <period period="EARLY_SPRING">47</period>
+                <period period="MID_SPRING">46</period>
+                <period period="LATE_SPRING">43</period>
+                <period period="EARLY_SUMMER">42</period>
+                <period period="MID_SUMMER">41</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">42</period>
+                <period period="MID_AUTUMN">45</period>
+                <period period="LATE_AUTUMN">47</period>
+                <period period="EARLY_WINTER">49</period>
+                <period period="MID_WINTER">50</period>
+                <period period="LATE_WINTER">50</period>
+            </history>
+        </fillType>
+        <fillType fillType="MEADOW">
+            <history>
+                <period period="EARLY_SPRING">45</period>
+                <period period="MID_SPRING">45</period>
+                <period period="LATE_SPRING">45</period>
+                <period period="EARLY_SUMMER">45</period>
+                <period period="MID_SUMMER">45</period>
+                <period period="LATE_SUMMER">45</period>
+                <period period="EARLY_AUTUMN">45</period>
+                <period period="MID_AUTUMN">45</period>
+                <period period="LATE_AUTUMN">45</period>
+                <period period="EARLY_WINTER">45</period>
+                <period period="MID_WINTER">45</period>
+                <period period="LATE_WINTER">45</period>
+            </history>
+        </fillType>
+        <fillType fillType="GRASS_WINDROW">
+            <history>
+                <period period="EARLY_SPRING">46</period>
+                <period period="MID_SPRING">44</period>
+                <period period="LATE_SPRING">42</period>
+                <period period="EARLY_SUMMER">41</period>
+                <period period="MID_SUMMER">40</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">44</period>
+                <period period="MID_AUTUMN">45</period>
+                <period period="LATE_AUTUMN">47</period>
+                <period period="EARLY_WINTER">49</period>
+                <period period="MID_WINTER">50</period>
+                <period period="LATE_WINTER">48</period>
+            </history>
+        </fillType>
+        <fillType fillType="DRYGRASS">
+            <history>
+                <period period="EARLY_SPRING">50</period>
+                <period period="MID_SPRING">49</period>
+                <period period="LATE_SPRING">46</period>
+                <period period="EARLY_SUMMER">45</period>
+                <period period="MID_SUMMER">43</period>
+                <period period="LATE_SUMMER">43</period>
+                <period period="EARLY_AUTUMN">45</period>
+                <period period="MID_AUTUMN">48</period>
+                <period period="LATE_AUTUMN">50</period>
+                <period period="EARLY_WINTER">52</period>
+                <period period="MID_WINTER">53</period>
+                <period period="LATE_WINTER">53</period>
+            </history>
+        </fillType>
+        <fillType fillType="DRYGRASS_WINDROW">
+            <history>
+                <period period="EARLY_SPRING">59</period>
+                <period period="MID_SPRING">57</period>
+                <period period="LATE_SPRING">54</period>
+                <period period="EARLY_SUMMER">52</period>
+                <period period="MID_SUMMER">52</period>
+                <period period="LATE_SUMMER">52</period>
+                <period period="EARLY_AUTUMN">57</period>
+                <period period="MID_AUTUMN">59</period>
+                <period period="LATE_AUTUMN">61</period>
+                <period period="EARLY_WINTER">62</period>
+                <period period="MID_WINTER">63</period>
+                <period period="LATE_WINTER">62</period>
+            </history>
+        </fillType>
+        <fillType fillType="STRAW">
+            <history>
+                <period period="EARLY_SPRING">43</period>
+                <period period="MID_SPRING">43</period>
+                <period period="LATE_SPRING">40</period>
+                <period period="EARLY_SUMMER">37</period>
+                <period period="MID_SUMMER">34</period>
+                <period period="LATE_SUMMER">33</period>
+                <period period="EARLY_AUTUMN">41</period>
+                <period period="MID_AUTUMN">43</period>
+                <period period="LATE_AUTUMN">45</period>
+                <period period="EARLY_WINTER">49</period>
+                <period period="MID_WINTER">48</period>
+                <period period="LATE_WINTER">43</period>
+            </history>
+        </fillType>
+        <fillType fillType="WHEAT_CUT">
+            <history>
+                <period period="EARLY_SPRING">41</period>
+                <period period="MID_SPRING">41</period>
+                <period period="LATE_SPRING">41</period>
+                <period period="EARLY_SUMMER">41</period>
+                <period period="MID_SUMMER">41</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">41</period>
+                <period period="MID_AUTUMN">41</period>
+                <period period="LATE_AUTUMN">41</period>
+                <period period="EARLY_WINTER">41</period>
+                <period period="MID_WINTER">41</period>
+                <period period="LATE_WINTER">41</period>
+            </history>
+        </fillType>
+        <fillType fillType="BARLEY_CUT">
+            <history>
+                <period period="EARLY_SPRING">41</period>
+                <period period="MID_SPRING">41</period>
+                <period period="LATE_SPRING">41</period>
+                <period period="EARLY_SUMMER">41</period>
+                <period period="MID_SUMMER">41</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">41</period>
+                <period period="MID_AUTUMN">41</period>
+                <period period="LATE_AUTUMN">41</period>
+                <period period="EARLY_WINTER">41</period>
+                <period period="MID_WINTER">41</period>
+                <period period="LATE_WINTER">41</period>
+            </history>
+        </fillType>
+        <fillType fillType="OAT_CUT">
+            <history>
+                <period period="EARLY_SPRING">41</period>
+                <period period="MID_SPRING">41</period>
+                <period period="LATE_SPRING">41</period>
+                <period period="EARLY_SUMMER">41</period>
+                <period period="MID_SUMMER">41</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">41</period>
+                <period period="MID_AUTUMN">41</period>
+                <period period="LATE_AUTUMN">41</period>
+                <period period="EARLY_WINTER">41</period>
+                <period period="MID_WINTER">41</period>
+                <period period="LATE_WINTER">41</period>
+            </history>
+        </fillType>
+        <fillType fillType="CANOLA_CUT">
+            <history>
+                <period period="EARLY_SPRING">41</period>
+                <period period="MID_SPRING">41</period>
+                <period period="LATE_SPRING">41</period>
+                <period period="EARLY_SUMMER">41</period>
+                <period period="MID_SUMMER">41</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">41</period>
+                <period period="MID_AUTUMN">41</period>
+                <period period="LATE_AUTUMN">41</period>
+                <period period="EARLY_WINTER">41</period>
+                <period period="MID_WINTER">41</period>
+                <period period="LATE_WINTER">41</period>
+            </history>
+        </fillType>
+        <fillType fillType="SOYBEAN_CUT">
+            <history>
+                <period period="EARLY_SPRING">41</period>
+                <period period="MID_SPRING">41</period>
+                <period period="LATE_SPRING">41</period>
+                <period period="EARLY_SUMMER">41</period>
+                <period period="MID_SUMMER">41</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">41</period>
+                <period period="MID_AUTUMN">41</period>
+                <period period="LATE_AUTUMN">41</period>
+                <period period="EARLY_WINTER">41</period>
+                <period period="MID_WINTER">41</period>
+                <period period="LATE_WINTER">41</period>
+            </history>
+        </fillType>
+        <fillType fillType="GRAPE">
+            <history>
+                <period period="EARLY_SPRING">648</period>
+                <period period="MID_SPRING">692</period>
+                <period period="LATE_SPRING">700</period>
+                <period period="EARLY_SUMMER">643</period>
+                <period period="MID_SUMMER">590</period>
+                <period period="LATE_SUMMER">546</period>
+                <period period="EARLY_AUTUMN">459</period>
+                <period period="MID_AUTUMN">481</period>
+                <period period="LATE_AUTUMN">526</period>
+                <period period="EARLY_WINTER">559</period>
+                <period period="MID_WINTER">593</period>
+                <period period="LATE_WINTER">623</period>
+            </history>
+        </fillType>
+        <fillType fillType="OLIVE">
+            <history>
+                <period period="EARLY_SPRING">603</period>
+                <period period="MID_SPRING">634</period>
+                <period period="LATE_SPRING">685</period>
+                <period period="EARLY_SUMMER">696</period>
+                <period period="MID_SUMMER">642</period>
+                <period period="LATE_SUMMER">605</period>
+                <period period="EARLY_AUTUMN">521</period>
+                <period period="MID_AUTUMN">481</period>
+                <period period="LATE_AUTUMN">465</period>
+                <period period="EARLY_WINTER">507</period>
+                <period period="MID_WINTER">539</period>
+                <period period="LATE_WINTER">573</period>
+            </history>
+        </fillType>
+        <fillType fillType="MILK">
+            <history>
+                <period period="EARLY_SPRING">709</period>
+                <period period="MID_SPRING">673</period>
+                <period period="LATE_SPRING">632</period>
+                <period period="EARLY_SUMMER">628</period>
+                <period period="MID_SUMMER">647</period>
+                <period period="LATE_SUMMER">663</period>
+                <period period="EARLY_AUTUMN">760</period>
+                <period period="MID_AUTUMN">726</period>
+                <period period="LATE_AUTUMN">668</period>
+                <period period="EARLY_WINTER">696</period>
+                <period period="MID_WINTER">739</period>
+                <period period="LATE_WINTER">729</period>
+            </history>
+        </fillType>
+        <fillType fillType="GOATMILK">
+            <history>
+                <period period="EARLY_SPRING">2829</period>
+                <period period="MID_SPRING">2685</period>
+                <period period="LATE_SPRING">2518</period>
+                <period period="EARLY_SUMMER">2502</period>
+                <period period="MID_SUMMER">2579</period>
+                <period period="LATE_SUMMER">2644</period>
+                <period period="EARLY_AUTUMN">3024</period>
+                <period period="MID_AUTUMN">2867</period>
+                <period period="LATE_AUTUMN">2615</period>
+                <period period="EARLY_WINTER">2772</period>
+                <period period="MID_WINTER">2951</period>
+                <period period="LATE_WINTER">2912</period>
+            </history>
+        </fillType>
+        <fillType fillType="BUFFALOMILK">
+            <history>
+                <period period="EARLY_SPRING">3623</period>
+                <period period="MID_SPRING">3444</period>
+                <period period="LATE_SPRING">3236</period>
+                <period period="EARLY_SUMMER">3216</period>
+                <period period="MID_SUMMER">3312</period>
+                <period period="LATE_SUMMER">3392</period>
+                <period period="EARLY_AUTUMN">3849</period>
+                <period period="MID_AUTUMN">3657</period>
+                <period period="LATE_AUTUMN">3356</period>
+                <period period="EARLY_WINTER">3551</period>
+                <period period="MID_WINTER">3773</period>
+                <period period="LATE_WINTER">3725</period>
+            </history>
+        </fillType>
+        <fillType fillType="WOOL">
+            <history>
+                <period period="EARLY_SPRING">1129</period>
+                <period period="MID_SPRING">1213</period>
+                <period period="LATE_SPRING">1196</period>
+                <period period="EARLY_SUMMER">1049</period>
+                <period period="MID_SUMMER">913</period>
+                <period period="LATE_SUMMER">848</period>
+                <period period="EARLY_AUTUMN">707</period>
+                <period period="MID_AUTUMN">744</period>
+                <period period="LATE_AUTUMN">846</period>
+                <period period="EARLY_WINTER">895</period>
+                <period period="MID_WINTER">896</period>
+                <period period="LATE_WINTER">992</period>
+            </history>
+        </fillType>
+        <fillType fillType="EGG">
+            <history>
+                <period period="EARLY_SPRING">838</period>
+                <period period="MID_SPRING">895</period>
+                <period period="LATE_SPRING">1137</period>
+                <period period="EARLY_SUMMER">1266</period>
+                <period period="MID_SUMMER">1162</period>
+                <period period="LATE_SUMMER">1045</period>
+                <period period="EARLY_AUTUMN">1165</period>
+                <period period="MID_AUTUMN">1295</period>
+                <period period="LATE_AUTUMN">1416</period>
+                <period period="EARLY_WINTER">1298</period>
+                <period period="MID_WINTER">1124</period>
+                <period period="LATE_WINTER">956</period>
+            </history>
+        </fillType>
+        <fillType fillType="LIQUIDSEEDTREATMENT">
+            <history>
+                <period period="EARLY_SPRING">665</period>
+                <period period="MID_SPRING">679</period>
+                <period period="LATE_SPRING">700</period>
+                <period period="EARLY_SUMMER">700</period>
+                <period period="MID_SUMMER">735</period>
+                <period period="LATE_SUMMER">770</period>
+                <period period="EARLY_AUTUMN">805</period>
+                <period period="MID_AUTUMN">770</period>
+                <period period="LATE_AUTUMN">770</period>
+                <period period="EARLY_WINTER">735</period>
+                <period period="MID_WINTER">700</period>
+                <period period="LATE_WINTER">679</period>
+            </history>
+        </fillType>
+        <fillType fillType="HONEY">
+            <history>
+                <period period="EARLY_SPRING">1108</period>
+                <period period="MID_SPRING">1054</period>
+                <period period="LATE_SPRING">1014</period>
+                <period period="EARLY_SUMMER">992</period>
+                <period period="MID_SUMMER">955</period>
+                <period period="LATE_SUMMER">932</period>
+                <period period="EARLY_AUTUMN">917</period>
+                <period period="MID_AUTUMN">932</period>
+                <period period="LATE_AUTUMN">968</period>
+                <period period="EARLY_WINTER">1011</period>
+                <period period="MID_WINTER">1049</period>
+                <period period="LATE_WINTER">1098</period>
+            </history>
+        </fillType>
+        <fillType fillType="LETTUCE">
+            <history>
+                <period period="EARLY_SPRING">1032</period>
+                <period period="MID_SPRING">1019</period>
+                <period period="LATE_SPRING">998</period>
+                <period period="EARLY_SUMMER">967</period>
+                <period period="MID_SUMMER">969</period>
+                <period period="LATE_SUMMER">977</period>
+                <period period="EARLY_AUTUMN">883</period>
+                <period period="MID_AUTUMN">920</period>
+                <period period="LATE_AUTUMN">980</period>
+                <period period="EARLY_WINTER">1029</period>
+                <period period="MID_WINTER">1097</period>
+                <period period="LATE_WINTER">1081</period>
+            </history>
+        </fillType>
+        <fillType fillType="TOMATO">
+            <history>
+                <period period="EARLY_SPRING">524</period>
+                <period period="MID_SPRING">511</period>
+                <period period="LATE_SPRING">497</period>
+                <period period="EARLY_SUMMER">481</period>
+                <period period="MID_SUMMER">482</period>
+                <period period="LATE_SUMMER">487</period>
+                <period period="EARLY_AUTUMN">452</period>
+                <period period="MID_AUTUMN">470</period>
+                <period period="LATE_AUTUMN">500</period>
+                <period period="EARLY_WINTER">524</period>
+                <period period="MID_WINTER">557</period>
+                <period period="LATE_WINTER">549</period>
+            </history>
+        </fillType>
+        <fillType fillType="STRAWBERRY">
+            <history>
+                <period period="EARLY_SPRING">466</period>
+                <period period="MID_SPRING">458</period>
+                <period period="LATE_SPRING">450</period>
+                <period period="EARLY_SUMMER">436</period>
+                <period period="MID_SUMMER">436</period>
+                <period period="LATE_SUMMER">435</period>
+                <period period="EARLY_AUTUMN">403</period>
+                <period period="MID_AUTUMN">420</period>
+                <period period="LATE_AUTUMN">446</period>
+                <period period="EARLY_WINTER">466</period>
+                <period period="MID_WINTER">497</period>
+                <period period="LATE_WINTER">489</period>
+            </history>
+        </fillType>
+        <fillType fillType="SPRING_ONION">
+            <history>
+                <period period="EARLY_SPRING">468</period>
+                <period period="MID_SPRING">456</period>
+                <period period="LATE_SPRING">444</period>
+                <period period="EARLY_SUMMER">430</period>
+                <period period="MID_SUMMER">432</period>
+                <period period="LATE_SUMMER">439</period>
+                <period period="EARLY_AUTUMN">407</period>
+                <period period="MID_AUTUMN">425</period>
+                <period period="LATE_AUTUMN">452</period>
+                <period period="EARLY_WINTER">468</period>
+                <period period="MID_WINTER">498</period>
+                <period period="LATE_WINTER">491</period>
+            </history>
+        </fillType>
+        <fillType fillType="NAPACABBAGE">
+            <history>
+                <period period="EARLY_SPRING">365</period>
+                <period period="MID_SPRING">358</period>
+                <period period="LATE_SPRING">351</period>
+                <period period="EARLY_SUMMER">341</period>
+                <period period="MID_SUMMER">340</period>
+                <period period="LATE_SUMMER">337</period>
+                <period period="EARLY_AUTUMN">311</period>
+                <period period="MID_AUTUMN">325</period>
+                <period period="LATE_AUTUMN">345</period>
+                <period period="EARLY_WINTER">363</period>
+                <period period="MID_WINTER">387</period>
+                <period period="LATE_WINTER">382</period>
+            </history>
+        </fillType>
+        <fillType fillType="CHILLI">
+            <history>
+                <period period="EARLY_SPRING">473</period>
+                <period period="MID_SPRING">462</period>
+                <period period="LATE_SPRING">453</period>
+                <period period="EARLY_SUMMER">441</period>
+                <period period="MID_SUMMER">439</period>
+                <period period="LATE_SUMMER">436</period>
+                <period period="EARLY_AUTUMN">409</period>
+                <period period="MID_AUTUMN">425</period>
+                <period period="LATE_AUTUMN">451</period>
+                <period period="EARLY_WINTER">471</period>
+                <period period="MID_WINTER">502</period>
+                <period period="LATE_WINTER">495</period>
+            </history>
+        </fillType>
+        <fillType fillType="GARLIC">
+            <history>
+                <period period="EARLY_SPRING">467</period>
+                <period period="MID_SPRING">460</period>
+                <period period="LATE_SPRING">451</period>
+                <period period="EARLY_SUMMER">438</period>
+                <period period="MID_SUMMER">437</period>
+                <period period="LATE_SUMMER">436</period>
+                <period period="EARLY_AUTUMN">404</period>
+                <period period="MID_AUTUMN">419</period>
+                <period period="LATE_AUTUMN">444</period>
+                <period period="EARLY_WINTER">465</period>
+                <period period="MID_WINTER">495</period>
+                <period period="LATE_WINTER">488</period>
+            </history>
+        </fillType>
+        <fillType fillType="ENOKI">
+            <history>
+                <period period="EARLY_SPRING">440</period>
+                <period period="MID_SPRING">431</period>
+                <period period="LATE_SPRING">421</period>
+                <period period="EARLY_SUMMER">408</period>
+                <period period="MID_SUMMER">409</period>
+                <period period="LATE_SUMMER">413</period>
+                <period period="EARLY_AUTUMN">381</period>
+                <period period="MID_AUTUMN">397</period>
+                <period period="LATE_AUTUMN">424</period>
+                <period period="EARLY_WINTER">441</period>
+                <period period="MID_WINTER">468</period>
+                <period period="LATE_WINTER">461</period>
+            </history>
+        </fillType>
+        <fillType fillType="OYSTER">
+            <history>
+                <period period="EARLY_SPRING">896</period>
+                <period period="MID_SPRING">877</period>
+                <period period="LATE_SPRING">856</period>
+                <period period="EARLY_SUMMER">828</period>
+                <period period="MID_SUMMER">829</period>
+                <period period="LATE_SUMMER">836</period>
+                <period period="EARLY_AUTUMN">779</period>
+                <period period="MID_AUTUMN">812</period>
+                <period period="LATE_AUTUMN">860</period>
+                <period period="EARLY_WINTER">896</period>
+                <period period="MID_WINTER">954</period>
+                <period period="LATE_WINTER">940</period>
+            </history>
+        </fillType>
+        <fillType fillType="BOARDS">
+            <history>
+                <period period="EARLY_SPRING">1158</period>
+                <period period="MID_SPRING">1261</period>
+                <period period="LATE_SPRING">1344</period>
+                <period period="EARLY_SUMMER">1402</period>
+                <period period="MID_SUMMER">1398</period>
+                <period period="LATE_SUMMER">1326</period>
+                <period period="EARLY_AUTUMN">1255</period>
+                <period period="MID_AUTUMN">1241</period>
+                <period period="LATE_AUTUMN">1212</period>
+                <period period="EARLY_WINTER">1174</period>
+                <period period="MID_WINTER">1160</period>
+                <period period="LATE_WINTER">1138</period>
+            </history>
+        </fillType>
+        <fillType fillType="PLANKS">
+            <history>
+                <period period="EARLY_SPRING">1948</period>
+                <period period="MID_SPRING">1938</period>
+                <period period="LATE_SPRING">1936</period>
+                <period period="EARLY_SUMMER">1936</period>
+                <period period="MID_SUMMER">1938</period>
+                <period period="LATE_SUMMER">1957</period>
+                <period period="EARLY_AUTUMN">1901</period>
+                <period period="MID_AUTUMN">1909</period>
+                <period period="LATE_AUTUMN">1927</period>
+                <period period="EARLY_WINTER">1957</period>
+                <period period="MID_WINTER">1956</period>
+                <period period="LATE_WINTER">1956</period>
+            </history>
+        </fillType>
+        <fillType fillType="WOODBEAM">
+            <history>
+                <period period="EARLY_SPRING">2937</period>
+                <period period="MID_SPRING">2914</period>
+                <period period="LATE_SPRING">2897</period>
+                <period period="EARLY_SUMMER">2889</period>
+                <period period="MID_SUMMER">2869</period>
+                <period period="LATE_SUMMER">2849</period>
+                <period period="EARLY_AUTUMN">2993</period>
+                <period period="MID_AUTUMN">2991</period>
+                <period period="LATE_AUTUMN">2974</period>
+                <period period="EARLY_WINTER">2946</period>
+                <period period="MID_WINTER">2939</period>
+                <period period="LATE_WINTER">2939</period>
+            </history>
+        </fillType>
+        <fillType fillType="PREFABWALL">
+            <history>
+                <period period="EARLY_SPRING">4906</period>
+                <period period="MID_SPRING">4907</period>
+                <period period="LATE_SPRING">4908</period>
+                <period period="EARLY_SUMMER">4907</period>
+                <period period="MID_SUMMER">4907</period>
+                <period period="LATE_SUMMER">4907</period>
+                <period period="EARLY_AUTUMN">4996</period>
+                <period period="MID_AUTUMN">4993</period>
+                <period period="LATE_AUTUMN">4975</period>
+                <period period="EARLY_WINTER">4918</period>
+                <period period="MID_WINTER">4906</period>
+                <period period="LATE_WINTER">4906</period>
+            </history>
+        </fillType>
+        <fillType fillType="FLOUR">
+            <history>
+                <period period="EARLY_SPRING">717</period>
+                <period period="MID_SPRING">719</period>
+                <period period="LATE_SPRING">670</period>
+                <period period="EARLY_SUMMER">622</period>
+                <period period="MID_SUMMER">572</period>
+                <period period="LATE_SUMMER">565</period>
+                <period period="EARLY_AUTUMN">688</period>
+                <period period="MID_AUTUMN">721</period>
+                <period period="LATE_AUTUMN">768</period>
+                <period period="EARLY_WINTER">813</period>
+                <period period="MID_WINTER">798</period>
+                <period period="LATE_WINTER">714</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICEFLOUR">
+            <history>
+                <period period="EARLY_SPRING">953</period>
+                <period period="MID_SPRING">954</period>
+                <period period="LATE_SPRING">890</period>
+                <period period="EARLY_SUMMER">824</period>
+                <period period="MID_SUMMER">757</period>
+                <period period="LATE_SUMMER">745</period>
+                <period period="EARLY_AUTUMN">913</period>
+                <period period="MID_AUTUMN">960</period>
+                <period period="LATE_AUTUMN">1024</period>
+                <period period="EARLY_WINTER">1088</period>
+                <period period="MID_WINTER">1068</period>
+                <period period="LATE_WINTER">958</period>
+            </history>
+        </fillType>
+        <fillType fillType="BREAD">
+            <history>
+                <period period="EARLY_SPRING">1720</period>
+                <period period="MID_SPRING">1725</period>
+                <period period="LATE_SPRING">1609</period>
+                <period period="EARLY_SUMMER">1494</period>
+                <period period="MID_SUMMER">1376</period>
+                <period period="LATE_SUMMER">1364</period>
+                <period period="EARLY_AUTUMN">1629</period>
+                <period period="MID_AUTUMN">1708</period>
+                <period period="LATE_AUTUMN">1830</period>
+                <period period="EARLY_WINTER">1954</period>
+                <period period="MID_WINTER">1919</period>
+                <period period="LATE_WINTER">1719</period>
+            </history>
+        </fillType>
+        <fillType fillType="CAKE">
+            <history>
+                <period period="EARLY_SPRING">3482</period>
+                <period period="MID_SPRING">3312</period>
+                <period period="LATE_SPRING">3116</period>
+                <period period="EARLY_SUMMER">3098</period>
+                <period period="MID_SUMMER">3188</period>
+                <period period="LATE_SUMMER">3262</period>
+                <period period="EARLY_AUTUMN">3568</period>
+                <period period="MID_AUTUMN">3405</period>
+                <period period="LATE_AUTUMN">3157</period>
+                <period period="EARLY_WINTER">3402</period>
+                <period period="MID_WINTER">3623</period>
+                <period period="LATE_WINTER">3578</period>
+            </history>
+        </fillType>
+        <fillType fillType="MILK_BOTTLED">
+            <history>
+                <period period="EARLY_SPRING">593</period>
+                <period period="MID_SPRING">563</period>
+                <period period="LATE_SPRING">530</period>
+                <period period="EARLY_SUMMER">526</period>
+                <period period="MID_SUMMER">542</period>
+                <period period="LATE_SUMMER">553</period>
+                <period period="EARLY_AUTUMN">623</period>
+                <period period="MID_AUTUMN">595</period>
+                <period period="LATE_AUTUMN">550</period>
+                <period period="EARLY_WINTER">584</period>
+                <period period="MID_WINTER">620</period>
+                <period period="LATE_WINTER">612</period>
+            </history>
+        </fillType>
+        <fillType fillType="GOATMILK_BOTTLED">
+            <history>
+                <period period="EARLY_SPRING">2207</period>
+                <period period="MID_SPRING">2087</period>
+                <period period="LATE_SPRING">1957</period>
+                <period period="EARLY_SUMMER">1945</period>
+                <period period="MID_SUMMER">2002</period>
+                <period period="LATE_SUMMER">2050</period>
+                <period period="EARLY_AUTUMN">2295</period>
+                <period period="MID_AUTUMN">2191</period>
+                <period period="LATE_AUTUMN">2032</period>
+                <period period="EARLY_WINTER">2164</period>
+                <period period="MID_WINTER">2299</period>
+                <period period="LATE_WINTER">2270</period>
+            </history>
+        </fillType>
+        <fillType fillType="BUFFALOMILK_BOTTLED">
+            <history>
+                <period period="EARLY_SPRING">2618</period>
+                <period period="MID_SPRING">2501</period>
+                <period period="LATE_SPRING">2355</period>
+                <period period="EARLY_SUMMER">2341</period>
+                <period period="MID_SUMMER">2409</period>
+                <period period="LATE_SUMMER">2465</period>
+                <period period="EARLY_AUTUMN">2692</period>
+                <period period="MID_AUTUMN">2575</period>
+                <period period="LATE_AUTUMN">2393</period>
+                <period period="EARLY_WINTER">2556</period>
+                <period period="MID_WINTER">2721</period>
+                <period period="LATE_WINTER">2687</period>
+            </history>
+        </fillType>
+        <fillType fillType="BUTTER">
+            <history>
+                <period period="EARLY_SPRING">1150</period>
+                <period period="MID_SPRING">1086</period>
+                <period period="LATE_SPRING">1021</period>
+                <period period="EARLY_SUMMER">1017</period>
+                <period period="MID_SUMMER">1047</period>
+                <period period="LATE_SUMMER">1075</period>
+                <period period="EARLY_AUTUMN">1216</period>
+                <period period="MID_AUTUMN">1157</period>
+                <period period="LATE_AUTUMN">1064</period>
+                <period period="EARLY_WINTER">1131</period>
+                <period period="MID_WINTER">1201</period>
+                <period period="LATE_WINTER">1186</period>
+            </history>
+        </fillType>
+        <fillType fillType="CHEESE">
+            <history>
+                <period period="EARLY_SPRING">1874</period>
+                <period period="MID_SPRING">1787</period>
+                <period period="LATE_SPRING">1681</period>
+                <period period="EARLY_SUMMER">1671</period>
+                <period period="MID_SUMMER">1719</period>
+                <period period="LATE_SUMMER">1760</period>
+                <period period="EARLY_AUTUMN">1957</period>
+                <period period="MID_AUTUMN">1870</period>
+                <period period="LATE_AUTUMN">1733</period>
+                <period period="EARLY_WINTER">1833</period>
+                <period period="MID_WINTER">1950</period>
+                <period period="LATE_WINTER">1925</period>
+            </history>
+        </fillType>
+        <fillType fillType="BUFFALOMOZZARELLA">
+            <history>
+                <period period="EARLY_SPRING">7898</period>
+                <period period="MID_SPRING">7510</period>
+                <period period="LATE_SPRING">7069</period>
+                <period period="EARLY_SUMMER">7030</period>
+                <period period="MID_SUMMER">7237</period>
+                <period period="LATE_SUMMER">7408</period>
+                <period period="EARLY_AUTUMN">8127</period>
+                <period period="MID_AUTUMN">7777</period>
+                <period period="LATE_AUTUMN">7244</period>
+                <period period="EARLY_WINTER">7735</period>
+                <period period="MID_WINTER">8220</period>
+                <period period="LATE_WINTER">8117</period>
+            </history>
+        </fillType>
+        <fillType fillType="GOATCHEESE">
+            <history>
+                <period period="EARLY_SPRING">1816</period>
+                <period period="MID_SPRING">1727</period>
+                <period period="LATE_SPRING">1624</period>
+                <period period="EARLY_SUMMER">1616</period>
+                <period period="MID_SUMMER">1667</period>
+                <period period="LATE_SUMMER">1713</period>
+                <period period="EARLY_AUTUMN">1910</period>
+                <period period="MID_AUTUMN">1822</period>
+                <period period="LATE_AUTUMN">1681</period>
+                <period period="EARLY_WINTER">1780</period>
+                <period period="MID_WINTER">1891</period>
+                <period period="LATE_WINTER">1867</period>
+            </history>
+        </fillType>
+        <fillType fillType="CHOCOLATE">
+            <history>
+                <period period="EARLY_SPRING">1985</period>
+                <period period="MID_SPRING">2044</period>
+                <period period="LATE_SPRING">2117</period>
+                <period period="EARLY_SUMMER">2016</period>
+                <period period="MID_SUMMER">1832</period>
+                <period period="LATE_SUMMER">1844</period>
+                <period period="EARLY_AUTUMN">1842</period>
+                <period period="MID_AUTUMN">1873</period>
+                <period period="LATE_AUTUMN">1947</period>
+                <period period="EARLY_WINTER">2024</period>
+                <period period="MID_WINTER">2115</period>
+                <period period="LATE_WINTER">2060</period>
+            </history>
+        </fillType>
+        <fillType fillType="POTATOCHIPS">
+            <history>
+                <period period="EARLY_SPRING">1462</period>
+                <period period="MID_SPRING">1462</period>
+                <period period="LATE_SPRING">1463</period>
+                <period period="EARLY_SUMMER">1464</period>
+                <period period="MID_SUMMER">1473</period>
+                <period period="LATE_SUMMER">1493</period>
+                <period period="EARLY_AUTUMN">1485</period>
+                <period period="MID_AUTUMN">1485</period>
+                <period period="LATE_AUTUMN">1481</period>
+                <period period="EARLY_WINTER">1468</period>
+                <period period="MID_WINTER">1463</period>
+                <period period="LATE_WINTER">1463</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICEROLLS">
+            <history>
+                <period period="EARLY_SPRING">1542</period>
+                <period period="MID_SPRING">1542</period>
+                <period period="LATE_SPRING">1543</period>
+                <period period="EARLY_SUMMER">1545</period>
+                <period period="MID_SUMMER">1551</period>
+                <period period="LATE_SUMMER">1563</period>
+                <period period="EARLY_AUTUMN">1524</period>
+                <period period="MID_AUTUMN">1525</period>
+                <period period="LATE_AUTUMN">1531</period>
+                <period period="EARLY_WINTER">1543</period>
+                <period period="MID_WINTER">1542</period>
+                <period period="LATE_WINTER">1542</period>
+            </history>
+        </fillType>
+        <fillType fillType="FERMENTEDNAPACABBAGE">
+            <history>
+                <period period="EARLY_SPRING">653</period>
+                <period period="MID_SPRING">654</period>
+                <period period="LATE_SPRING">654</period>
+                <period period="EARLY_SUMMER">654</period>
+                <period period="MID_SUMMER">654</period>
+                <period period="LATE_SUMMER">654</period>
+                <period period="EARLY_AUTUMN">649</period>
+                <period period="MID_AUTUMN">648</period>
+                <period period="LATE_AUTUMN">647</period>
+                <period period="EARLY_WINTER">652</period>
+                <period period="MID_WINTER">653</period>
+                <period period="LATE_WINTER">653</period>
+            </history>
+        </fillType>
+        <fillType fillType="PRESERVEDCARROTS">
+            <history>
+                <period period="EARLY_SPRING">579</period>
+                <period period="MID_SPRING">573</period>
+                <period period="LATE_SPRING">571</period>
+                <period period="EARLY_SUMMER">571</period>
+                <period period="MID_SUMMER">571</period>
+                <period period="LATE_SUMMER">571</period>
+                <period period="EARLY_AUTUMN">585</period>
+                <period period="MID_AUTUMN">585</period>
+                <period period="LATE_AUTUMN">585</period>
+                <period period="EARLY_WINTER">582</period>
+                <period period="MID_WINTER">580</period>
+                <period period="LATE_WINTER">580</period>
+            </history>
+        </fillType>
+        <fillType fillType="PRESERVEDPARSNIP">
+            <history>
+                <period period="EARLY_SPRING">574</period>
+                <period period="MID_SPRING">578</period>
+                <period period="LATE_SPRING">579</period>
+                <period period="EARLY_SUMMER">579</period>
+                <period period="MID_SUMMER">581</period>
+                <period period="LATE_SUMMER">585</period>
+                <period period="EARLY_AUTUMN">571</period>
+                <period period="MID_AUTUMN">571</period>
+                <period period="LATE_AUTUMN">569</period>
+                <period period="EARLY_WINTER">571</period>
+                <period period="MID_WINTER">573</period>
+                <period period="LATE_WINTER">573</period>
+            </history>
+        </fillType>
+        <fillType fillType="PRESERVEDBEETROOT">
+            <history>
+                <period period="EARLY_SPRING">562</period>
+                <period period="MID_SPRING">560</period>
+                <period period="LATE_SPRING">559</period>
+                <period period="EARLY_SUMMER">559</period>
+                <period period="MID_SUMMER">559</period>
+                <period period="LATE_SUMMER">559</period>
+                <period period="EARLY_AUTUMN">564</period>
+                <period period="MID_AUTUMN">564</period>
+                <period period="LATE_AUTUMN">565</period>
+                <period period="EARLY_WINTER">563</period>
+                <period period="MID_WINTER">562</period>
+                <period period="LATE_WINTER">562</period>
+            </history>
+        </fillType>
+        <fillType fillType="NOODLESOUP">
+            <history>
+                <period period="EARLY_SPRING">1515</period>
+                <period period="MID_SPRING">1524</period>
+                <period period="LATE_SPRING">1528</period>
+                <period period="EARLY_SUMMER">1530</period>
+                <period period="MID_SUMMER">1531</period>
+                <period period="LATE_SUMMER">1533</period>
+                <period period="EARLY_AUTUMN">1534</period>
+                <period period="MID_AUTUMN">1523</period>
+                <period period="LATE_AUTUMN">1504</period>
+                <period period="EARLY_WINTER">1511</period>
+                <period period="MID_WINTER">1513</period>
+                <period period="LATE_WINTER">1513</period>
+            </history>
+        </fillType>
+        <fillType fillType="SOUPCANSMIXED">
+            <history>
+                <period period="EARLY_SPRING">934</period>
+                <period period="MID_SPRING">946</period>
+                <period period="LATE_SPRING">950</period>
+                <period period="EARLY_SUMMER">952</period>
+                <period period="MID_SUMMER">953</period>
+                <period period="LATE_SUMMER">953</period>
+                <period period="EARLY_AUTUMN">930</period>
+                <period period="MID_AUTUMN">930</period>
+                <period period="LATE_AUTUMN">930</period>
+                <period period="EARLY_WINTER">930</period>
+                <period period="MID_WINTER">932</period>
+                <period period="LATE_WINTER">932</period>
+            </history>
+        </fillType>
+        <fillType fillType="SOUPCANSCARROTS">
+            <history>
+                <period period="EARLY_SPRING">891</period>
+                <period period="MID_SPRING">898</period>
+                <period period="LATE_SPRING">900</period>
+                <period period="EARLY_SUMMER">901</period>
+                <period period="MID_SUMMER">901</period>
+                <period period="LATE_SUMMER">902</period>
+                <period period="EARLY_AUTUMN">882</period>
+                <period period="MID_AUTUMN">886</period>
+                <period period="LATE_AUTUMN">892</period>
+                <period period="EARLY_WINTER">889</period>
+                <period period="MID_WINTER">889</period>
+                <period period="LATE_WINTER">890</period>
+            </history>
+        </fillType>
+        <fillType fillType="SOUPCANSPARSNIP">
+            <history>
+                <period period="EARLY_SPRING">873</period>
+                <period period="MID_SPRING">874</period>
+                <period period="LATE_SPRING">875</period>
+                <period period="EARLY_SUMMER">875</period>
+                <period period="MID_SUMMER">876</period>
+                <period period="LATE_SUMMER">872</period>
+                <period period="EARLY_AUTUMN">884</period>
+                <period period="MID_AUTUMN">882</period>
+                <period period="LATE_AUTUMN">876</period>
+                <period period="EARLY_WINTER">873</period>
+                <period period="MID_WINTER">873</period>
+                <period period="LATE_WINTER">873</period>
+            </history>
+        </fillType>
+        <fillType fillType="SOUPCANSBEETROOT">
+            <history>
+                <period period="EARLY_SPRING">849</period>
+                <period period="MID_SPRING">850</period>
+                <period period="LATE_SPRING">850</period>
+                <period period="EARLY_SUMMER">849</period>
+                <period period="MID_SUMMER">849</period>
+                <period period="LATE_SUMMER">846</period>
+                <period period="EARLY_AUTUMN">853</period>
+                <period period="MID_AUTUMN">852</period>
+                <period period="LATE_AUTUMN">850</period>
+                <period period="EARLY_WINTER">849</period>
+                <period period="MID_WINTER">849</period>
+                <period period="LATE_WINTER">849</period>
+            </history>
+        </fillType>
+        <fillType fillType="SOUPCANSPOTATO">
+            <history>
+                <period period="EARLY_SPRING">1263</period>
+                <period period="MID_SPRING">1263</period>
+                <period period="LATE_SPRING">1263</period>
+                <period period="EARLY_SUMMER">1263</period>
+                <period period="MID_SUMMER">1263</period>
+                <period period="LATE_SUMMER">1262</period>
+                <period period="EARLY_AUTUMN">1228</period>
+                <period period="MID_AUTUMN">1232</period>
+                <period period="LATE_AUTUMN">1247</period>
+                <period period="EARLY_WINTER">1261</period>
+                <period period="MID_WINTER">1263</period>
+                <period period="LATE_WINTER">1263</period>
+            </history>
+        </fillType>
+        <fillType fillType="FABRIC">
+            <history>
+                <period period="EARLY_SPRING">4699</period>
+                <period period="MID_SPRING">5042</period>
+                <period period="LATE_SPRING">4937</period>
+                <period period="EARLY_SUMMER">4302</period>
+                <period period="MID_SUMMER">3719</period>
+                <period period="LATE_SUMMER">3441</period>
+                <period period="EARLY_AUTUMN">3083</period>
+                <period period="MID_AUTUMN">3198</period>
+                <period period="LATE_AUTUMN">3554</period>
+                <period period="EARLY_WINTER">3700</period>
+                <period period="MID_WINTER">3695</period>
+                <period period="LATE_WINTER">4102</period>
+            </history>
+        </fillType>
+        <fillType fillType="CLOTHES">
+            <history>
+                <period period="EARLY_SPRING">10183</period>
+                <period period="MID_SPRING">10912</period>
+                <period period="LATE_SPRING">10688</period>
+                <period period="EARLY_SUMMER">9339</period>
+                <period period="MID_SUMMER">8100</period>
+                <period period="LATE_SUMMER">7507</period>
+                <period period="EARLY_AUTUMN">6555</period>
+                <period period="MID_AUTUMN">6834</period>
+                <period period="LATE_AUTUMN">7694</period>
+                <period period="EARLY_WINTER">8060</period>
+                <period period="MID_WINTER">8051</period>
+                <period period="LATE_WINTER">8915</period>
+            </history>
+        </fillType>
+        <fillType fillType="SUGAR">
+            <history>
+                <period period="EARLY_SPRING">466</period>
+                <period period="MID_SPRING">485</period>
+                <period period="LATE_SPRING">496</period>
+                <period period="EARLY_SUMMER">505</period>
+                <period period="MID_SUMMER">513</period>
+                <period period="LATE_SUMMER">511</period>
+                <period period="EARLY_AUTUMN">525</period>
+                <period period="MID_AUTUMN">521</period>
+                <period period="LATE_AUTUMN">512</period>
+                <period period="EARLY_WINTER">489</period>
+                <period period="MID_WINTER">468</period>
+                <period period="LATE_WINTER">460</period>
+            </history>
+        </fillType>
+        <fillType fillType="CEREAL">
+            <history>
+                <period period="EARLY_SPRING">4233</period>
+                <period period="MID_SPRING">3922</period>
+                <period period="LATE_SPRING">3770</period>
+                <period period="EARLY_SUMMER">3746</period>
+                <period period="MID_SUMMER">3793</period>
+                <period period="LATE_SUMMER">3834</period>
+                <period period="EARLY_AUTUMN">3765</period>
+                <period period="MID_AUTUMN">3709</period>
+                <period period="LATE_AUTUMN">3695</period>
+                <period period="EARLY_WINTER">3860</period>
+                <period period="MID_WINTER">4001</period>
+                <period period="LATE_WINTER">4187</period>
+            </history>
+        </fillType>
+        <fillType fillType="FURNITURE">
+            <history>
+                <period period="EARLY_SPRING">1776</period>
+                <period period="MID_SPRING">1922</period>
+                <period period="LATE_SPRING">2044</period>
+                <period period="EARLY_SUMMER">2124</period>
+                <period period="MID_SUMMER">2119</period>
+                <period period="LATE_SUMMER">2025</period>
+                <period period="EARLY_AUTUMN">1883</period>
+                <period period="MID_AUTUMN">1870</period>
+                <period period="LATE_AUTUMN">1853</period>
+                <period period="EARLY_WINTER">1826</period>
+                <period period="MID_WINTER">1798</period>
+                <period period="LATE_WINTER">1765</period>
+            </history>
+        </fillType>
+        <fillType fillType="CARTONROLL">
+            <history>
+                <period period="EARLY_SPRING">2901</period>
+                <period period="MID_SPRING">2875</period>
+                <period period="LATE_SPRING">2865</period>
+                <period period="EARLY_SUMMER">2864</period>
+                <period period="MID_SUMMER">2863</period>
+                <period period="LATE_SUMMER">2862</period>
+                <period period="EARLY_AUTUMN">2894</period>
+                <period period="MID_AUTUMN">2895</period>
+                <period period="LATE_AUTUMN">2896</period>
+                <period period="EARLY_WINTER">2901</period>
+                <period period="MID_WINTER">2903</period>
+                <period period="LATE_WINTER">2903</period>
+            </history>
+        </fillType>
+        <fillType fillType="PAPERROLL">
+            <history>
+                <period period="EARLY_SPRING">3193</period>
+                <period period="MID_SPRING">3218</period>
+                <period period="LATE_SPRING">3240</period>
+                <period period="EARLY_SUMMER">3250</period>
+                <period period="MID_SUMMER">3263</period>
+                <period period="LATE_SUMMER">3272</period>
+                <period period="EARLY_AUTUMN">3181</period>
+                <period period="MID_AUTUMN">3181</period>
+                <period period="LATE_AUTUMN">3181</period>
+                <period period="EARLY_WINTER">3187</period>
+                <period period="MID_WINTER">3191</period>
+                <period period="LATE_WINTER">3191</period>
+            </history>
+        </fillType>
+        <fillType fillType="PIANO">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="WAGON">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="TOYTRACTOR">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="SUNFLOWER_OIL">
+            <history>
+                <period period="EARLY_SPRING">2135</period>
+                <period period="MID_SPRING">1997</period>
+                <period period="LATE_SPRING">1718</period>
+                <period period="EARLY_SUMMER">1617</period>
+                <period period="MID_SUMMER">1736</period>
+                <period period="LATE_SUMMER">1836</period>
+                <period period="EARLY_AUTUMN">1938</period>
+                <period period="MID_AUTUMN">1930</period>
+                <period period="LATE_AUTUMN">1505</period>
+                <period period="EARLY_WINTER">1178</period>
+                <period period="MID_WINTER">1654</period>
+                <period period="LATE_WINTER">2104</period>
+            </history>
+        </fillType>
+        <fillType fillType="CANOLA_OIL">
+            <history>
+                <period period="EARLY_SPRING">1712</period>
+                <period period="MID_SPRING">1603</period>
+                <period period="LATE_SPRING">1477</period>
+                <period period="EARLY_SUMMER">1354</period>
+                <period period="MID_SUMMER">1357</period>
+                <period period="LATE_SUMMER">1471</period>
+                <period period="EARLY_AUTUMN">1774</period>
+                <period period="MID_AUTUMN">1813</period>
+                <period period="LATE_AUTUMN">1933</period>
+                <period period="EARLY_WINTER">1898</period>
+                <period period="MID_WINTER">1699</period>
+                <period period="LATE_WINTER">1700</period>
+            </history>
+        </fillType>
+        <fillType fillType="OLIVE_OIL">
+            <history>
+                <period period="EARLY_SPRING">2504</period>
+                <period period="MID_SPRING">2595</period>
+                <period period="LATE_SPRING">2789</period>
+                <period period="EARLY_SUMMER">2833</period>
+                <period period="MID_SUMMER">2609</period>
+                <period period="LATE_SUMMER">2463</period>
+                <period period="EARLY_AUTUMN">2093</period>
+                <period period="MID_AUTUMN">1938</period>
+                <period period="LATE_AUTUMN">1898</period>
+                <period period="EARLY_WINTER">2112</period>
+                <period period="MID_WINTER">2246</period>
+                <period period="LATE_WINTER">2383</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICE_OIL">
+            <history>
+                <period period="EARLY_SPRING">1821</period>
+                <period period="MID_SPRING">1900</period>
+                <period period="LATE_SPRING">2047</period>
+                <period period="EARLY_SUMMER">2078</period>
+                <period period="MID_SUMMER">1912</period>
+                <period period="LATE_SUMMER">1791</period>
+                <period period="EARLY_AUTUMN">1565</period>
+                <period period="MID_AUTUMN">1452</period>
+                <period period="LATE_AUTUMN">1418</period>
+                <period period="EARLY_WINTER">1544</period>
+                <period period="MID_WINTER">1635</period>
+                <period period="LATE_WINTER">1734</period>
+            </history>
+        </fillType>
+        <fillType fillType="RAISINS">
+            <history>
+                <period period="EARLY_SPRING">1757</period>
+                <period period="MID_SPRING">1724</period>
+                <period period="LATE_SPRING">1638</period>
+                <period period="EARLY_SUMMER">1537</period>
+                <period period="MID_SUMMER">1550</period>
+                <period period="LATE_SUMMER">1660</period>
+                <period period="EARLY_AUTUMN">1809</period>
+                <period period="MID_AUTUMN">1778</period>
+                <period period="LATE_AUTUMN">1641</period>
+                <period period="EARLY_WINTER">1504</period>
+                <period period="MID_WINTER">1536</period>
+                <period period="LATE_WINTER">1689</period>
+            </history>
+        </fillType>
+        <fillType fillType="GRAPEJUICE">
+            <history>
+                <period period="EARLY_SPRING">1682</period>
+                <period period="MID_SPRING">1725</period>
+                <period period="LATE_SPRING">1690</period>
+                <period period="EARLY_SUMMER">1590</period>
+                <period period="MID_SUMMER">1597</period>
+                <period period="LATE_SUMMER">1681</period>
+                <period period="EARLY_AUTUMN">1699</period>
+                <period period="MID_AUTUMN">1731</period>
+                <period period="LATE_AUTUMN">1708</period>
+                <period period="EARLY_WINTER">1600</period>
+                <period period="MID_WINTER">1705</period>
+                <period period="LATE_WINTER">1769</period>
+            </history>
+        </fillType>
+        <fillType fillType="CEMENT">
+            <history>
+                <period period="EARLY_SPRING">1049</period>
+                <period period="MID_SPRING">1043</period>
+                <period period="LATE_SPRING">1040</period>
+                <period period="EARLY_SUMMER">1039</period>
+                <period period="MID_SUMMER">1037</period>
+                <period period="LATE_SUMMER">1039</period>
+                <period period="EARLY_AUTUMN">1049</period>
+                <period period="MID_AUTUMN">1049</period>
+                <period period="LATE_AUTUMN">1049</period>
+                <period period="EARLY_WINTER">1049</period>
+                <period period="MID_WINTER">1049</period>
+                <period period="LATE_WINTER">1049</period>
+            </history>
+        </fillType>
+        <fillType fillType="BARREL">
+            <history>
+                <period period="EARLY_SPRING">1780</period>
+                <period period="MID_SPRING">1780</period>
+                <period period="LATE_SPRING">1780</period>
+                <period period="EARLY_SUMMER">1780</period>
+                <period period="MID_SUMMER">1780</period>
+                <period period="LATE_SUMMER">1780</period>
+                <period period="EARLY_AUTUMN">1791</period>
+                <period period="MID_AUTUMN">1785</period>
+                <period period="LATE_AUTUMN">1773</period>
+                <period period="EARLY_WINTER">1779</period>
+                <period period="MID_WINTER">1780</period>
+                <period period="LATE_WINTER">1780</period>
+            </history>
+        </fillType>
+        <fillType fillType="BATHTUB">
+            <history>
+                <period period="EARLY_SPRING">1690</period>
+                <period period="MID_SPRING">1700</period>
+                <period period="LATE_SPRING">1702</period>
+                <period period="EARLY_SUMMER">1703</period>
+                <period period="MID_SUMMER">1703</period>
+                <period period="LATE_SUMMER">1703</period>
+                <period period="EARLY_AUTUMN">1657</period>
+                <period period="MID_AUTUMN">1657</period>
+                <period period="LATE_AUTUMN">1667</period>
+                <period period="EARLY_WINTER">1687</period>
+                <period period="MID_WINTER">1688</period>
+                <period period="LATE_WINTER">1688</period>
+            </history>
+        </fillType>
+        <fillType fillType="BUCKET">
+            <history>
+                <period period="EARLY_SPRING">1280</period>
+                <period period="MID_SPRING">1282</period>
+                <period period="LATE_SPRING">1283</period>
+                <period period="EARLY_SUMMER">1283</period>
+                <period period="MID_SUMMER">1284</period>
+                <period period="LATE_SUMMER">1284</period>
+                <period period="EARLY_AUTUMN">1264</period>
+                <period period="MID_AUTUMN">1264</period>
+                <period period="LATE_AUTUMN">1267</period>
+                <period period="EARLY_WINTER">1278</period>
+                <period period="MID_WINTER">1281</period>
+                <period period="LATE_WINTER">1281</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROOFPLATES">
+            <history>
+                <period period="EARLY_SPRING">1584</period>
+                <period period="MID_SPRING">1589</period>
+                <period period="LATE_SPRING">1590</period>
+                <period period="EARLY_SUMMER">1590</period>
+                <period period="MID_SUMMER">1590</period>
+                <period period="LATE_SUMMER">1594</period>
+                <period period="EARLY_AUTUMN">1550</period>
+                <period period="MID_AUTUMN">1551</period>
+                <period period="LATE_AUTUMN">1559</period>
+                <period period="EARLY_WINTER">1577</period>
+                <period period="MID_WINTER">1582</period>
+                <period period="LATE_WINTER">1582</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROPE">
+            <history>
+                <period period="EARLY_SPRING">5151</period>
+                <period period="MID_SPRING">5117</period>
+                <period period="LATE_SPRING">5093</period>
+                <period period="EARLY_SUMMER">5083</period>
+                <period period="MID_SUMMER">5057</period>
+                <period period="LATE_SUMMER">5008</period>
+                <period period="EARLY_AUTUMN">5152</period>
+                <period period="MID_AUTUMN">5152</period>
+                <period period="LATE_AUTUMN">5152</period>
+                <period period="EARLY_WINTER">5152</period>
+                <period period="MID_WINTER">5152</period>
+                <period period="LATE_WINTER">5152</period>
+            </history>
+        </fillType>
+        <fillType fillType="CANNED_PEAS">
+            <history>
+                <period period="EARLY_SPRING">2579</period>
+                <period period="MID_SPRING">2592</period>
+                <period period="LATE_SPRING">2594</period>
+                <period period="EARLY_SUMMER">2594</period>
+                <period period="MID_SUMMER">2594</period>
+                <period period="LATE_SUMMER">2594</period>
+                <period period="EARLY_AUTUMN">2572</period>
+                <period period="MID_AUTUMN">2568</period>
+                <period period="LATE_AUTUMN">2562</period>
+                <period period="EARLY_WINTER">2571</period>
+                <period period="MID_WINTER">2575</period>
+                <period period="LATE_WINTER">2576</period>
+            </history>
+        </fillType>
+        <fillType fillType="CEMENTBRICKS">
+            <history>
+                <period period="EARLY_SPRING">1577</period>
+                <period period="MID_SPRING">1577</period>
+                <period period="LATE_SPRING">1577</period>
+                <period period="EARLY_SUMMER">1577</period>
+                <period period="MID_SUMMER">1577</period>
+                <period period="LATE_SUMMER">1577</period>
+                <period period="EARLY_AUTUMN">1584</period>
+                <period period="MID_AUTUMN">1580</period>
+                <period period="LATE_AUTUMN">1572</period>
+                <period period="EARLY_WINTER">1576</period>
+                <period period="MID_WINTER">1577</period>
+                <period period="LATE_WINTER">1577</period>
+            </history>
+        </fillType>
+        <fillType fillType="SPINACH_BAGS">
+            <history>
+                <period period="EARLY_SPRING">787</period>
+                <period period="MID_SPRING">782</period>
+                <period period="LATE_SPRING">780</period>
+                <period period="EARLY_SUMMER">778</period>
+                <period period="MID_SUMMER">778</period>
+                <period period="LATE_SUMMER">777</period>
+                <period period="EARLY_AUTUMN">787</period>
+                <period period="MID_AUTUMN">787</period>
+                <period period="LATE_AUTUMN">787</period>
+                <period period="EARLY_WINTER">787</period>
+                <period period="MID_WINTER">787</period>
+                <period period="LATE_WINTER">787</period>
+            </history>
+        </fillType>
+        <fillType fillType="JARRED_GREENBEAN">
+            <history>
+                <period period="EARLY_SPRING">1861</period>
+                <period period="MID_SPRING">1875</period>
+                <period period="LATE_SPRING">1881</period>
+                <period period="EARLY_SUMMER">1883</period>
+                <period period="MID_SUMMER">1889</period>
+                <period period="LATE_SUMMER">1909</period>
+                <period period="EARLY_AUTUMN">1852</period>
+                <period period="MID_AUTUMN">1852</period>
+                <period period="LATE_AUTUMN">1852</period>
+                <period period="EARLY_WINTER">1856</period>
+                <period period="MID_WINTER">1859</period>
+                <period period="LATE_WINTER">1859</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICE_BAGS">
+            <history>
+                <period period="EARLY_SPRING">1465</period>
+                <period period="MID_SPRING">1466</period>
+                <period period="LATE_SPRING">1466</period>
+                <period period="EARLY_SUMMER">1466</period>
+                <period period="MID_SUMMER">1464</period>
+                <period period="LATE_SUMMER">1456</period>
+                <period period="EARLY_AUTUMN">1457</period>
+                <period period="MID_AUTUMN">1456</period>
+                <period period="LATE_AUTUMN">1454</period>
+                <period period="EARLY_WINTER">1461</period>
+                <period period="MID_WINTER">1464</period>
+                <period period="LATE_WINTER">1464</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICE_BOXES">
+            <history>
+                <period period="EARLY_SPRING">2728</period>
+                <period period="MID_SPRING">2725</period>
+                <period period="LATE_SPRING">2720</period>
+                <period period="EARLY_SUMMER">2717</period>
+                <period period="MID_SUMMER">2712</period>
+                <period period="LATE_SUMMER">2716</period>
+                <period period="EARLY_AUTUMN">2785</period>
+                <period period="MID_AUTUMN">2780</period>
+                <period period="LATE_AUTUMN">2761</period>
+                <period period="EARLY_WINTER">2737</period>
+                <period period="MID_WINTER">2730</period>
+                <period period="LATE_WINTER">2729</period>
+            </history>
+        </fillType>
+        <fillType fillType="SEEDS">
+            <history>
+                <period period="EARLY_SPRING">356</period>
+                <period period="MID_SPRING">349</period>
+                <period period="LATE_SPRING">306</period>
+                <period period="EARLY_SUMMER">283</period>
+                <period period="MID_SUMMER">269</period>
+                <period period="LATE_SUMMER">255</period>
+                <period period="EARLY_AUTUMN">318</period>
+                <period period="MID_AUTUMN">334</period>
+                <period period="LATE_AUTUMN">374</period>
+                <period period="EARLY_WINTER">379</period>
+                <period period="MID_WINTER">372</period>
+                <period period="LATE_WINTER">334</period>
+            </history>
+        </fillType>
+        <fillType fillType="STONE">
+            <history>
+                <period period="EARLY_SPRING">50</period>
+                <period period="MID_SPRING">51</period>
+                <period period="LATE_SPRING">51</period>
+                <period period="EARLY_SUMMER">51</period>
+                <period period="MID_SUMMER">51</period>
+                <period period="LATE_SUMMER">50</period>
+                <period period="EARLY_AUTUMN">49</period>
+                <period period="MID_AUTUMN">49</period>
+                <period period="LATE_AUTUMN">49</period>
+                <period period="EARLY_WINTER">50</period>
+                <period period="MID_WINTER">50</period>
+                <period period="LATE_WINTER">50</period>
+            </history>
+        </fillType>
+        <fillType fillType="MANURE">
+            <history>
+                <period period="EARLY_SPRING">34</period>
+                <period period="MID_SPRING">33</period>
+                <period period="LATE_SPRING">31</period>
+                <period period="EARLY_SUMMER">29</period>
+                <period period="MID_SUMMER">29</period>
+                <period period="LATE_SUMMER">29</period>
+                <period period="EARLY_AUTUMN">32</period>
+                <period period="MID_AUTUMN">34</period>
+                <period period="LATE_AUTUMN">36</period>
+                <period period="EARLY_WINTER">37</period>
+                <period period="MID_WINTER">37</period>
+                <period period="LATE_WINTER">36</period>
+            </history>
+        </fillType>
+        <fillType fillType="LIQUIDMANURE">
+            <history>
+                <period period="EARLY_SPRING">34</period>
+                <period period="MID_SPRING">33</period>
+                <period period="LATE_SPRING">31</period>
+                <period period="EARLY_SUMMER">30</period>
+                <period period="MID_SUMMER">29</period>
+                <period period="LATE_SUMMER">29</period>
+                <period period="EARLY_AUTUMN">33</period>
+                <period period="MID_AUTUMN">34</period>
+                <period period="LATE_AUTUMN">35</period>
+                <period period="EARLY_WINTER">36</period>
+                <period period="MID_WINTER">36</period>
+                <period period="LATE_WINTER">35</period>
+            </history>
+        </fillType>
+        <fillType fillType="DIGESTATE">
+            <history>
+                <period period="EARLY_SPRING">35</period>
+                <period period="MID_SPRING">34</period>
+                <period period="LATE_SPRING">32</period>
+                <period period="EARLY_SUMMER">30</period>
+                <period period="MID_SUMMER">29</period>
+                <period period="LATE_SUMMER">29</period>
+                <period period="EARLY_AUTUMN">31</period>
+                <period period="MID_AUTUMN">32</period>
+                <period period="LATE_AUTUMN">35</period>
+                <period period="EARLY_WINTER">36</period>
+                <period period="MID_WINTER">37</period>
+                <period period="LATE_WINTER">37</period>
+            </history>
+        </fillType>
+        <fillType fillType="FORAGE">
+            <history>
+                <period period="EARLY_SPRING">126</period>
+                <period period="MID_SPRING">126</period>
+                <period period="LATE_SPRING">126</period>
+                <period period="EARLY_SUMMER">125</period>
+                <period period="MID_SUMMER">124</period>
+                <period period="LATE_SUMMER">121</period>
+                <period period="EARLY_AUTUMN">126</period>
+                <period period="MID_AUTUMN">126</period>
+                <period period="LATE_AUTUMN">126</period>
+                <period period="EARLY_WINTER">126</period>
+                <period period="MID_WINTER">126</period>
+                <period period="LATE_WINTER">126</period>
+            </history>
+        </fillType>
+        <fillType fillType="FORAGE_MIXING">
+            <history>
+                <period period="EARLY_SPRING">39</period>
+                <period period="MID_SPRING">39</period>
+                <period period="LATE_SPRING">39</period>
+                <period period="EARLY_SUMMER">39</period>
+                <period period="MID_SUMMER">39</period>
+                <period period="LATE_SUMMER">39</period>
+                <period period="EARLY_AUTUMN">39</period>
+                <period period="MID_AUTUMN">39</period>
+                <period period="LATE_AUTUMN">39</period>
+                <period period="EARLY_WINTER">39</period>
+                <period period="MID_WINTER">39</period>
+                <period period="LATE_WINTER">39</period>
+            </history>
+        </fillType>
+        <fillType fillType="WATER">
+            <history>
+                <period period="EARLY_SPRING">96</period>
+                <period period="MID_SPRING">100</period>
+                <period period="LATE_SPRING">99</period>
+                <period period="EARLY_SUMMER">99</period>
+                <period period="MID_SUMMER">105</period>
+                <period period="LATE_SUMMER">112</period>
+                <period period="EARLY_AUTUMN">107</period>
+                <period period="MID_AUTUMN">107</period>
+                <period period="LATE_AUTUMN">107</period>
+                <period period="EARLY_WINTER">101</period>
+                <period period="MID_WINTER">97</period>
+                <period period="LATE_WINTER">95</period>
+            </history>
+        </fillType>
+        <fillType fillType="CHAFF">
+            <history>
+                <period period="EARLY_SPRING">46</period>
+                <period period="MID_SPRING">44</period>
+                <period period="LATE_SPRING">42</period>
+                <period period="EARLY_SUMMER">42</period>
+                <period period="MID_SUMMER">43</period>
+                <period period="LATE_SUMMER">41</period>
+                <period period="EARLY_AUTUMN">45</period>
+                <period period="MID_AUTUMN">45</period>
+                <period period="LATE_AUTUMN">47</period>
+                <period period="EARLY_WINTER">48</period>
+                <period period="MID_WINTER">49</period>
+                <period period="LATE_WINTER">48</period>
+            </history>
+        </fillType>
+        <fillType fillType="TREESAPLINGS">
+            <history>
+                <period period="EARLY_SPRING">100</period>
+                <period period="MID_SPRING">100</period>
+                <period period="LATE_SPRING">100</period>
+                <period period="EARLY_SUMMER">100</period>
+                <period period="MID_SUMMER">100</period>
+                <period period="LATE_SUMMER">100</period>
+                <period period="EARLY_AUTUMN">100</period>
+                <period period="MID_AUTUMN">100</period>
+                <period period="LATE_AUTUMN">100</period>
+                <period period="EARLY_WINTER">100</period>
+                <period period="MID_WINTER">100</period>
+                <period period="LATE_WINTER">100</period>
+            </history>
+        </fillType>
+        <fillType fillType="TREE">
+            <history>
+                <period period="EARLY_SPRING">100</period>
+                <period period="MID_SPRING">100</period>
+                <period period="LATE_SPRING">100</period>
+                <period period="EARLY_SUMMER">100</period>
+                <period period="MID_SUMMER">100</period>
+                <period period="LATE_SUMMER">100</period>
+                <period period="EARLY_AUTUMN">100</period>
+                <period period="MID_AUTUMN">100</period>
+                <period period="LATE_AUTUMN">100</period>
+                <period period="EARLY_WINTER">100</period>
+                <period period="MID_WINTER">100</period>
+                <period period="LATE_WINTER">100</period>
+            </history>
+        </fillType>
+        <fillType fillType="OILSEEDRADISH">
+            <history>
+                <period period="EARLY_SPRING">250</period>
+                <period period="MID_SPRING">250</period>
+                <period period="LATE_SPRING">250</period>
+                <period period="EARLY_SUMMER">250</period>
+                <period period="MID_SUMMER">250</period>
+                <period period="LATE_SUMMER">250</period>
+                <period period="EARLY_AUTUMN">250</period>
+                <period period="MID_AUTUMN">250</period>
+                <period period="LATE_AUTUMN">250</period>
+                <period period="EARLY_WINTER">250</period>
+                <period period="MID_WINTER">250</period>
+                <period period="LATE_WINTER">250</period>
+            </history>
+        </fillType>
+        <fillType fillType="POPLAR">
+            <history>
+                <period period="EARLY_SPRING">40</period>
+                <period period="MID_SPRING">40</period>
+                <period period="LATE_SPRING">40</period>
+                <period period="EARLY_SUMMER">40</period>
+                <period period="MID_SUMMER">40</period>
+                <period period="LATE_SUMMER">40</period>
+                <period period="EARLY_AUTUMN">40</period>
+                <period period="MID_AUTUMN">40</period>
+                <period period="LATE_AUTUMN">40</period>
+                <period period="EARLY_WINTER">40</period>
+                <period period="MID_WINTER">40</period>
+                <period period="LATE_WINTER">40</period>
+            </history>
+        </fillType>
+        <fillType fillType="DIESEL">
+            <history>
+                <period period="EARLY_SPRING">1500</period>
+                <period period="MID_SPRING">1500</period>
+                <period period="LATE_SPRING">1500</period>
+                <period period="EARLY_SUMMER">1500</period>
+                <period period="MID_SUMMER">1500</period>
+                <period period="LATE_SUMMER">1500</period>
+                <period period="EARLY_AUTUMN">1500</period>
+                <period period="MID_AUTUMN">1500</period>
+                <period period="LATE_AUTUMN">1500</period>
+                <period period="EARLY_WINTER">1500</period>
+                <period period="MID_WINTER">1500</period>
+                <period period="LATE_WINTER">1500</period>
+            </history>
+        </fillType>
+        <fillType fillType="DEF">
+            <history>
+                <period period="EARLY_SPRING">900</period>
+                <period period="MID_SPRING">900</period>
+                <period period="LATE_SPRING">900</period>
+                <period period="EARLY_SUMMER">900</period>
+                <period period="MID_SUMMER">900</period>
+                <period period="LATE_SUMMER">900</period>
+                <period period="EARLY_AUTUMN">900</period>
+                <period period="MID_AUTUMN">900</period>
+                <period period="LATE_AUTUMN">900</period>
+                <period period="EARLY_WINTER">900</period>
+                <period period="MID_WINTER">900</period>
+                <period period="LATE_WINTER">900</period>
+            </history>
+        </fillType>
+        <fillType fillType="AIR">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="ELECTRICCHARGE">
+            <history>
+                <period period="EARLY_SPRING">350</period>
+                <period period="MID_SPRING">350</period>
+                <period period="LATE_SPRING">350</period>
+                <period period="EARLY_SUMMER">350</period>
+                <period period="MID_SUMMER">350</period>
+                <period period="LATE_SUMMER">350</period>
+                <period period="EARLY_AUTUMN">350</period>
+                <period period="MID_AUTUMN">350</period>
+                <period period="LATE_AUTUMN">350</period>
+                <period period="EARLY_WINTER">350</period>
+                <period period="MID_WINTER">350</period>
+                <period period="LATE_WINTER">350</period>
+            </history>
+        </fillType>
+        <fillType fillType="METHANE">
+            <history>
+                <period period="EARLY_SPRING">450</period>
+                <period period="MID_SPRING">450</period>
+                <period period="LATE_SPRING">450</period>
+                <period period="EARLY_SUMMER">450</period>
+                <period period="MID_SUMMER">450</period>
+                <period period="LATE_SUMMER">450</period>
+                <period period="EARLY_AUTUMN">450</period>
+                <period period="MID_AUTUMN">450</period>
+                <period period="LATE_AUTUMN">450</period>
+                <period period="EARLY_WINTER">450</period>
+                <period period="MID_WINTER">450</period>
+                <period period="LATE_WINTER">450</period>
+            </history>
+        </fillType>
+        <fillType fillType="SNOW">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROADSALT">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROUNDBALE">
+            <history>
+                <period period="EARLY_SPRING">993</period>
+                <period period="MID_SPRING">987</period>
+                <period period="LATE_SPRING">986</period>
+                <period period="EARLY_SUMMER">986</period>
+                <period period="MID_SUMMER">986</period>
+                <period period="LATE_SUMMER">986</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">996</period>
+                <period period="MID_WINTER">994</period>
+                <period period="LATE_WINTER">994</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROUNDBALE_GRASS">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROUNDBALE_DRYGRASS">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROUNDBALE_COTTON">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="ROUNDBALE_WOOD">
+            <history>
+                <period period="EARLY_SPRING">1031</period>
+                <period period="MID_SPRING">1031</period>
+                <period period="LATE_SPRING">1031</period>
+                <period period="EARLY_SUMMER">1031</period>
+                <period period="MID_SUMMER">1031</period>
+                <period period="LATE_SUMMER">1031</period>
+                <period period="EARLY_AUTUMN">1009</period>
+                <period period="MID_AUTUMN">1006</period>
+                <period period="LATE_AUTUMN">1016</period>
+                <period period="EARLY_WINTER">1031</period>
+                <period period="MID_WINTER">1031</period>
+                <period period="LATE_WINTER">1031</period>
+            </history>
+        </fillType>
+        <fillType fillType="SQUAREBALE">
+            <history>
+                <period period="EARLY_SPRING">981</period>
+                <period period="MID_SPRING">1001</period>
+                <period period="LATE_SPRING">1010</period>
+                <period period="EARLY_SUMMER">1013</period>
+                <period period="MID_SUMMER">1020</period>
+                <period period="LATE_SUMMER">1029</period>
+                <period period="EARLY_AUTUMN">977</period>
+                <period period="MID_AUTUMN">977</period>
+                <period period="LATE_AUTUMN">977</period>
+                <period period="EARLY_WINTER">978</period>
+                <period period="MID_WINTER">979</period>
+                <period period="LATE_WINTER">979</period>
+            </history>
+        </fillType>
+        <fillType fillType="SQUAREBALE_GRASS">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="SQUAREBALE_DRYGRASS">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="SQUAREBALE_COTTON">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="SQUAREBALE_WOOD">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="BALE_WRAP">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="BALE_NET">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="BALE_TWINE">
+            <history>
+                <period period="EARLY_SPRING">1000</period>
+                <period period="MID_SPRING">1000</period>
+                <period period="LATE_SPRING">1000</period>
+                <period period="EARLY_SUMMER">1000</period>
+                <period period="MID_SUMMER">1000</period>
+                <period period="LATE_SUMMER">1000</period>
+                <period period="EARLY_AUTUMN">1000</period>
+                <period period="MID_AUTUMN">1000</period>
+                <period period="LATE_AUTUMN">1000</period>
+                <period period="EARLY_WINTER">1000</period>
+                <period period="MID_WINTER">1000</period>
+                <period period="LATE_WINTER">1000</period>
+            </history>
+        </fillType>
+        <fillType fillType="RICESAPLINGS">
+            <history>
+                <period period="EARLY_SPRING">3365</period>
+                <period period="MID_SPRING">3365</period>
+                <period period="LATE_SPRING">3365</period>
+                <period period="EARLY_SUMMER">3365</period>
+                <period period="MID_SUMMER">3360</period>
+                <period period="LATE_SUMMER">3344</period>
+                <period period="EARLY_AUTUMN">3372</period>
+                <period period="MID_AUTUMN">3369</period>
+                <period period="LATE_AUTUMN">3365</period>
+                <period period="EARLY_WINTER">3365</period>
+                <period period="MID_WINTER">3365</period>
+                <period period="LATE_WINTER">3365</period>
+            </history>
+        </fillType>
+        <fillType fillType="FERTILIZER">
+            <history>
+                <period period="EARLY_SPRING">1600</period>
+                <period period="MID_SPRING">1600</period>
+                <period period="LATE_SPRING">1600</period>
+                <period period="EARLY_SUMMER">1600</period>
+                <period period="MID_SUMMER">1600</period>
+                <period period="LATE_SUMMER">1600</period>
+                <period period="EARLY_AUTUMN">1600</period>
+                <period period="MID_AUTUMN">1600</period>
+                <period period="LATE_AUTUMN">1600</period>
+                <period period="EARLY_WINTER">1600</period>
+                <period period="MID_WINTER">1600</period>
+                <period period="LATE_WINTER">1600</period>
+            </history>
+        </fillType>
+        <fillType fillType="LIQUIDFERTILIZER">
+            <history>
+                <period period="EARLY_SPRING">1200</period>
+                <period period="MID_SPRING">1200</period>
+                <period period="LATE_SPRING">1200</period>
+                <period period="EARLY_SUMMER">1200</period>
+                <period period="MID_SUMMER">1200</period>
+                <period period="LATE_SUMMER">1200</period>
+                <period period="EARLY_AUTUMN">1200</period>
+                <period period="MID_AUTUMN">1200</period>
+                <period period="LATE_AUTUMN">1200</period>
+                <period period="EARLY_WINTER">1200</period>
+                <period period="MID_WINTER">1200</period>
+                <period period="LATE_WINTER">1200</period>
+            </history>
+        </fillType>
+        <fillType fillType="PIGFOOD">
+            <history>
+                <period period="EARLY_SPRING">1400</period>
+                <period period="MID_SPRING">1400</period>
+                <period period="LATE_SPRING">1400</period>
+                <period period="EARLY_SUMMER">1400</period>
+                <period period="MID_SUMMER">1400</period>
+                <period period="LATE_SUMMER">1400</period>
+                <period period="EARLY_AUTUMN">1400</period>
+                <period period="MID_AUTUMN">1400</period>
+                <period period="LATE_AUTUMN">1400</period>
+                <period period="EARLY_WINTER">1400</period>
+                <period period="MID_WINTER">1400</period>
+                <period period="LATE_WINTER">1400</period>
+            </history>
+        </fillType>
+        <fillType fillType="TARP">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="LIME">
+            <history>
+                <period period="EARLY_SPRING">225</period>
+                <period period="MID_SPRING">225</period>
+                <period period="LATE_SPRING">225</period>
+                <period period="EARLY_SUMMER">225</period>
+                <period period="MID_SUMMER">225</period>
+                <period period="LATE_SUMMER">225</period>
+                <period period="EARLY_AUTUMN">225</period>
+                <period period="MID_AUTUMN">225</period>
+                <period period="LATE_AUTUMN">225</period>
+                <period period="EARLY_WINTER">225</period>
+                <period period="MID_WINTER">225</period>
+                <period period="LATE_WINTER">225</period>
+            </history>
+        </fillType>
+        <fillType fillType="HERBICIDE">
+            <history>
+                <period period="EARLY_SPRING">1200</period>
+                <period period="MID_SPRING">1200</period>
+                <period period="LATE_SPRING">1200</period>
+                <period period="EARLY_SUMMER">1200</period>
+                <period period="MID_SUMMER">1200</period>
+                <period period="LATE_SUMMER">1200</period>
+                <period period="EARLY_AUTUMN">1200</period>
+                <period period="MID_AUTUMN">1200</period>
+                <period period="LATE_AUTUMN">1200</period>
+                <period period="EARLY_WINTER">1200</period>
+                <period period="MID_WINTER">1200</period>
+                <period period="LATE_WINTER">1200</period>
+            </history>
+        </fillType>
+        <fillType fillType="SILAGE_ADDITIVE">
+            <history>
+                <period period="EARLY_SPRING">1200</period>
+                <period period="MID_SPRING">1200</period>
+                <period period="LATE_SPRING">1200</period>
+                <period period="EARLY_SUMMER">1200</period>
+                <period period="MID_SUMMER">1200</period>
+                <period period="LATE_SUMMER">1200</period>
+                <period period="EARLY_AUTUMN">1200</period>
+                <period period="MID_AUTUMN">1200</period>
+                <period period="LATE_AUTUMN">1200</period>
+                <period period="EARLY_WINTER">1200</period>
+                <period period="MID_WINTER">1200</period>
+                <period period="LATE_WINTER">1200</period>
+            </history>
+        </fillType>
+        <fillType fillType="MINERAL_FEED">
+            <history>
+                <period period="EARLY_SPRING">1200</period>
+                <period period="MID_SPRING">1200</period>
+                <period period="LATE_SPRING">1200</period>
+                <period period="EARLY_SUMMER">1200</period>
+                <period period="MID_SUMMER">1200</period>
+                <period period="LATE_SUMMER">1200</period>
+                <period period="EARLY_AUTUMN">1200</period>
+                <period period="MID_AUTUMN">1200</period>
+                <period period="LATE_AUTUMN">1200</period>
+                <period period="EARLY_WINTER">1200</period>
+                <period period="MID_WINTER">1200</period>
+                <period period="LATE_WINTER">1200</period>
+            </history>
+        </fillType>
+        <fillType fillType="WEED">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_PALOMINO">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_BLACK">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_BAY">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_PINTO">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_SEAL_BROWN">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_GRAY">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_DUN">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="HORSE_CHESTNUT">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="COW_SWISS_BROWN">
+            <history>
+                <period period="EARLY_SPRING">5000000</period>
+                <period period="MID_SPRING">5000000</period>
+                <period period="LATE_SPRING">5000000</period>
+                <period period="EARLY_SUMMER">5000000</period>
+                <period period="MID_SUMMER">5000000</period>
+                <period period="LATE_SUMMER">5000000</period>
+                <period period="EARLY_AUTUMN">5000000</period>
+                <period period="MID_AUTUMN">5000000</period>
+                <period period="LATE_AUTUMN">5000000</period>
+                <period period="EARLY_WINTER">5000000</period>
+                <period period="MID_WINTER">5000000</period>
+                <period period="LATE_WINTER">5000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="COW_HOLSTEIN">
+            <history>
+                <period period="EARLY_SPRING">5000000</period>
+                <period period="MID_SPRING">5000000</period>
+                <period period="LATE_SPRING">5000000</period>
+                <period period="EARLY_SUMMER">5000000</period>
+                <period period="MID_SUMMER">5000000</period>
+                <period period="LATE_SUMMER">5000000</period>
+                <period period="EARLY_AUTUMN">5000000</period>
+                <period period="MID_AUTUMN">5000000</period>
+                <period period="LATE_AUTUMN">5000000</period>
+                <period period="EARLY_WINTER">5000000</period>
+                <period period="MID_WINTER">5000000</period>
+                <period period="LATE_WINTER">5000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="COW_LIMOUSIN">
+            <history>
+                <period period="EARLY_SPRING">5000000</period>
+                <period period="MID_SPRING">5000000</period>
+                <period period="LATE_SPRING">5000000</period>
+                <period period="EARLY_SUMMER">5000000</period>
+                <period period="MID_SUMMER">5000000</period>
+                <period period="LATE_SUMMER">5000000</period>
+                <period period="EARLY_AUTUMN">5000000</period>
+                <period period="MID_AUTUMN">5000000</period>
+                <period period="LATE_AUTUMN">5000000</period>
+                <period period="EARLY_WINTER">5000000</period>
+                <period period="MID_WINTER">5000000</period>
+                <period period="LATE_WINTER">5000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="COW_ANGUS">
+            <history>
+                <period period="EARLY_SPRING">5000000</period>
+                <period period="MID_SPRING">5000000</period>
+                <period period="LATE_SPRING">5000000</period>
+                <period period="EARLY_SUMMER">5000000</period>
+                <period period="MID_SUMMER">5000000</period>
+                <period period="LATE_SUMMER">5000000</period>
+                <period period="EARLY_AUTUMN">5000000</period>
+                <period period="MID_AUTUMN">5000000</period>
+                <period period="LATE_AUTUMN">5000000</period>
+                <period period="EARLY_WINTER">5000000</period>
+                <period period="MID_WINTER">5000000</period>
+                <period period="LATE_WINTER">5000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="COW_WATERBUFFALO">
+            <history>
+                <period period="EARLY_SPRING">5000000</period>
+                <period period="MID_SPRING">5000000</period>
+                <period period="LATE_SPRING">5000000</period>
+                <period period="EARLY_SUMMER">5000000</period>
+                <period period="MID_SUMMER">5000000</period>
+                <period period="LATE_SUMMER">5000000</period>
+                <period period="EARLY_AUTUMN">5000000</period>
+                <period period="MID_AUTUMN">5000000</period>
+                <period period="LATE_AUTUMN">5000000</period>
+                <period period="EARLY_WINTER">5000000</period>
+                <period period="MID_WINTER">5000000</period>
+                <period period="LATE_WINTER">5000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="COW_HIGHLAND_CATTLE">
+            <history>
+                <period period="EARLY_SPRING">5000000</period>
+                <period period="MID_SPRING">5000000</period>
+                <period period="LATE_SPRING">5000000</period>
+                <period period="EARLY_SUMMER">5000000</period>
+                <period period="MID_SUMMER">5000000</period>
+                <period period="LATE_SUMMER">5000000</period>
+                <period period="EARLY_AUTUMN">5000000</period>
+                <period period="MID_AUTUMN">5000000</period>
+                <period period="LATE_AUTUMN">5000000</period>
+                <period period="EARLY_WINTER">5000000</period>
+                <period period="MID_WINTER">5000000</period>
+                <period period="LATE_WINTER">5000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="COW_BRAHMAN">
+            <history>
+                <period period="EARLY_SPRING">5000000</period>
+                <period period="MID_SPRING">5000000</period>
+                <period period="LATE_SPRING">5000000</period>
+                <period period="EARLY_SUMMER">5000000</period>
+                <period period="MID_SUMMER">5000000</period>
+                <period period="LATE_SUMMER">5000000</period>
+                <period period="EARLY_AUTUMN">5000000</period>
+                <period period="MID_AUTUMN">5000000</period>
+                <period period="LATE_AUTUMN">5000000</period>
+                <period period="EARLY_WINTER">5000000</period>
+                <period period="MID_WINTER">5000000</period>
+                <period period="LATE_WINTER">5000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="SHEEP_LANDRACE">
+            <history>
+                <period period="EARLY_SPRING">4000000</period>
+                <period period="MID_SPRING">4000000</period>
+                <period period="LATE_SPRING">4000000</period>
+                <period period="EARLY_SUMMER">4000000</period>
+                <period period="MID_SUMMER">4000000</period>
+                <period period="LATE_SUMMER">4000000</period>
+                <period period="EARLY_AUTUMN">4000000</period>
+                <period period="MID_AUTUMN">4000000</period>
+                <period period="LATE_AUTUMN">4000000</period>
+                <period period="EARLY_WINTER">4000000</period>
+                <period period="MID_WINTER">4000000</period>
+                <period period="LATE_WINTER">4000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="SHEEP_SWISS_MOUNTAIN">
+            <history>
+                <period period="EARLY_SPRING">4000000</period>
+                <period period="MID_SPRING">4000000</period>
+                <period period="LATE_SPRING">4000000</period>
+                <period period="EARLY_SUMMER">4000000</period>
+                <period period="MID_SUMMER">4000000</period>
+                <period period="LATE_SUMMER">4000000</period>
+                <period period="EARLY_AUTUMN">4000000</period>
+                <period period="MID_AUTUMN">4000000</period>
+                <period period="LATE_AUTUMN">4000000</period>
+                <period period="EARLY_WINTER">4000000</period>
+                <period period="MID_WINTER">4000000</period>
+                <period period="LATE_WINTER">4000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="SHEEP_STEINSCHAF">
+            <history>
+                <period period="EARLY_SPRING">4000000</period>
+                <period period="MID_SPRING">4000000</period>
+                <period period="LATE_SPRING">4000000</period>
+                <period period="EARLY_SUMMER">4000000</period>
+                <period period="MID_SUMMER">4000000</period>
+                <period period="LATE_SUMMER">4000000</period>
+                <period period="EARLY_AUTUMN">4000000</period>
+                <period period="MID_AUTUMN">4000000</period>
+                <period period="LATE_AUTUMN">4000000</period>
+                <period period="EARLY_WINTER">4000000</period>
+                <period period="MID_WINTER">4000000</period>
+                <period period="LATE_WINTER">4000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="SHEEP_BLACK_WELSH">
+            <history>
+                <period period="EARLY_SPRING">4000000</period>
+                <period period="MID_SPRING">4000000</period>
+                <period period="LATE_SPRING">4000000</period>
+                <period period="EARLY_SUMMER">4000000</period>
+                <period period="MID_SUMMER">4000000</period>
+                <period period="LATE_SUMMER">4000000</period>
+                <period period="EARLY_AUTUMN">4000000</period>
+                <period period="MID_AUTUMN">4000000</period>
+                <period period="LATE_AUTUMN">4000000</period>
+                <period period="EARLY_WINTER">4000000</period>
+                <period period="MID_WINTER">4000000</period>
+                <period period="LATE_WINTER">4000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="PIG_LANDRACE">
+            <history>
+                <period period="EARLY_SPRING">3000000</period>
+                <period period="MID_SPRING">3000000</period>
+                <period period="LATE_SPRING">3000000</period>
+                <period period="EARLY_SUMMER">3000000</period>
+                <period period="MID_SUMMER">3000000</period>
+                <period period="LATE_SUMMER">3000000</period>
+                <period period="EARLY_AUTUMN">3000000</period>
+                <period period="MID_AUTUMN">3000000</period>
+                <period period="LATE_AUTUMN">3000000</period>
+                <period period="EARLY_WINTER">3000000</period>
+                <period period="MID_WINTER">3000000</period>
+                <period period="LATE_WINTER">3000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="PIG_BLACK_PIED">
+            <history>
+                <period period="EARLY_SPRING">3000000</period>
+                <period period="MID_SPRING">3000000</period>
+                <period period="LATE_SPRING">3000000</period>
+                <period period="EARLY_SUMMER">3000000</period>
+                <period period="MID_SUMMER">3000000</period>
+                <period period="LATE_SUMMER">3000000</period>
+                <period period="EARLY_AUTUMN">3000000</period>
+                <period period="MID_AUTUMN">3000000</period>
+                <period period="LATE_AUTUMN">3000000</period>
+                <period period="EARLY_WINTER">3000000</period>
+                <period period="MID_WINTER">3000000</period>
+                <period period="LATE_WINTER">3000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="PIG_BERKSHIRE">
+            <history>
+                <period period="EARLY_SPRING">3000000</period>
+                <period period="MID_SPRING">3000000</period>
+                <period period="LATE_SPRING">3000000</period>
+                <period period="EARLY_SUMMER">3000000</period>
+                <period period="MID_SUMMER">3000000</period>
+                <period period="LATE_SUMMER">3000000</period>
+                <period period="EARLY_AUTUMN">3000000</period>
+                <period period="MID_AUTUMN">3000000</period>
+                <period period="LATE_AUTUMN">3000000</period>
+                <period period="EARLY_WINTER">3000000</period>
+                <period period="MID_WINTER">3000000</period>
+                <period period="LATE_WINTER">3000000</period>
+            </history>
+        </fillType>
+        <fillType fillType="CHICKEN">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="CHICKEN_ROOSTER">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+        <fillType fillType="GOAT">
+            <history>
+                <period period="EARLY_SPRING">0</period>
+                <period period="MID_SPRING">0</period>
+                <period period="LATE_SPRING">0</period>
+                <period period="EARLY_SUMMER">0</period>
+                <period period="MID_SUMMER">0</period>
+                <period period="LATE_SUMMER">0</period>
+                <period period="EARLY_AUTUMN">0</period>
+                <period period="MID_AUTUMN">0</period>
+                <period period="LATE_AUTUMN">0</period>
+                <period period="EARLY_WINTER">0</period>
+                <period period="MID_WINTER">0</period>
+                <period period="LATE_WINTER">0</period>
+            </history>
+        </fillType>
+    </fillTypes>
+</economy>

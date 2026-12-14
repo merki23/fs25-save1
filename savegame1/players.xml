@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<players>
+    <player uniqueUserId="9ldBmGonHM4/eYRP23NSlq3heQhA/OzXg+56F00J4Qs=" timeLastConnected="2026/12/14 18:01">
+        <style filename="dataS/character/playerM/playerM.xml">
+            <facegear color="1"/>
+            <onepiece color="1" name="empty"/>
+            <bottom color="5" name="jeans"/>
+            <face color="1" name="head01"/>
+            <top color="1" name="aviatorJacket"/>
+            <gloves color="1" name="empty"/>
+            <headgear color="1" name="empty"/>
+            <glasses color="1" name="empty"/>
+            <footwear color="1" name="workBoots1"/>
+            <hairStyle color="6" name="hair16"/>
+            <beard color="6" name="fullStash_head01"/>
+        </style>
+        <handTools>
+            <handTool uniqueId="HandTool2e1e76a3f8ce42a39425542ace570869"/>
+        </handTools>
+    </player>
+    <player uniqueUserId="pIL50qjc2QVtTclKENA2LDiMDTam1T1NmVf7HHrTuxE=" timeLastConnected="2026/12/14 17:01">
+        <style filename="dataS/character/playerM/playerM.xml">
+            <facegear color="1"/>
+            <onepiece color="1" name="empty"/>
+            <bottom color="5" name="jeans"/>
+            <face color="1" name="head01"/>
+            <top color="10" name="tShirt01"/>
+            <gloves color="1" name="empty"/>
+            <headgear color="1" name="empty"/>
+            <glasses color="1" name="empty"/>
+            <footwear color="1" name="workBoots1"/>
+            <hairStyle color="22" name="hair06"/>
+            <beard color="22" name="empty"/>
+        </style>
+    </player>
+    <player uniqueUserId="5Zm6KOo/js84Za3TiunQ8zKXWHCa+UYcRedaYIYDruQ=" timeLastConnected="2026/12/13 23:44">
+        <style filename="dataS/character/playerM/playerM.xml">
+            <facegear color="1"/>
+            <onepiece color="1" name="empty"/>
+            <bottom color="5" name="jeans"/>
+            <face color="1" name="head01"/>
+            <top color="1" name="aviatorJacket"/>
+            <gloves color="2" name="empty"/>
+            <headgear color="12" name="ballcap"/>
+            <glasses color="1" name="sports2"/>
+            <footwear color="1" name="workBoots2"/>
+            <hairStyle color="19" name="hair02"/>
+            <beard color="19" name="trimmedBeard_head01"/>
+        </style>
+    </player>
+    <player uniqueUserId="Kh30R0iEXbzypMKCzBpAbt3msrIDMUZHz4t2gOsUfko=" timeLastConnected="2026/12/13 23:43">
+        <style filename="dataS/character/playerM/playerM.xml">
+            <facegear color="1"/>
+            <onepiece color="1" name="empty"/>
+            <bottom color="4" name="straussTrousers3rd"/>
+            <face color="1" name="head01"/>
+            <top color="7" name="claas"/>
+            <gloves color="8" name="esTrailLight02"/>
+            <headgear color="1" name="derbyTweedHat"/>
+            <glasses color="1" name="sports1"/>
+            <footwear color="32" name="sportSneakers"/>
+            <hairStyle color="20" name="hair01"/>
+            <beard color="20" name="empty"/>
+        </style>
+    </player>
+    <player uniqueUserId="3hmwIoKtk/ABcMHDgw4SSW+a25YDf50zc3gfzHt4rzA=" timeLastConnected="2026/12/13 23:44">
+        <style filename="dataS/character/playerM/playerM.xml">
+            <facegear color="1"/>
+            <onepiece color="1" name="empty"/>
+            <bottom color="5" name="jeans"/>
+            <face color="1" name="head03"/>
+            <top color="10" name="tShirt01"/>
+            <gloves color="1" name="esTrailLight02"/>
+            <headgear color="1" name="empty"/>
+            <glasses color="1" name="empty"/>
+            <footwear color="1" name="galoshes"/>
+            <hairStyle color="16" name="hair16"/>
+            <beard color="16" name="fullBeard_head03"/>
+        </style>
+    </player>
+    <player uniqueUserId="aYMvytLwnVPo0S+i8k7e/yjRLndlZzP5kTW143n0+PU=" timeLastConnected="2026/12/14 17:59">
+        <style filename="dataS/character/playerM/playerM.xml">
+            <facegear color="1"/>
+            <onepiece color="7" name="MFSuit"/>
+            <bottom color="5"/>
+            <face color="1" name="head04"/>
+            <top color="10"/>
+            <gloves color="37" name="racing"/>
+            <headgear color="10" name="MFhat"/>
+            <glasses color="1" name="sports2"/>
+            <footwear color="1" name="workBoots1"/>
+            <hairStyle color="6" name="hair02"/>
+            <beard color="6" name="empty"/>
+        </style>
+    </player>
+</players>

@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<npcs>
+    <npc name="GRANDPA" spotUniqueId="GRANDPA_FARMHOUSE">
+        <player uniqueUserId="5Zm6KOo/js84Za3TiunQ8zKXWHCa+UYcRedaYIYDruQ=" numContacts="4">
+            <conversation uniqueId="dbf194db50" numTriggered="1" lastMonotonicDay="18" lastDate="2026/12/08 20:54"/>
+            <conversation uniqueId="0bc5b0ce93" numTriggered="1" lastMonotonicDay="18" lastDate="2026/12/08 20:53"/>
+            <conversation uniqueId="668d04b3ad" numTriggered="1" lastMonotonicDay="18" lastDate="2026/12/08 20:53"/>
+            <conversation uniqueId="0eb8244863" numTriggered="1" lastMonotonicDay="18" lastDate="2026/12/08 20:54"/>
+        </player>
+        <player uniqueUserId="9ldBmGonHM4/eYRP23NSlq3heQhA/OzXg+56F00J4Qs=" numContacts="6">
+            <conversation uniqueId="0bc5b0ce93" numTriggered="3" lastMonotonicDay="26" lastDate="2026/12/11 23:57"/>
+            <conversation uniqueId="55ed571b91" numTriggered="1" lastMonotonicDay="26" lastDate="2026/12/11 23:57"/>
+            <conversation uniqueId="66409efb3f" numTriggered="1" lastMonotonicDay="6" lastDate="2026/12/06 21:16"/>
+            <conversation uniqueId="6183bdf4c5" numTriggered="1" lastMonotonicDay="6" lastDate="2026/12/06 21:16"/>
+        </player>
+    </npc>
+    <npc name="FORESTER" spotUniqueId="FORESTER_SHED"/>
+    <npc name="FARMER" spotUniqueId="FARMER_HOUSE"/>
+    <npc name="HELPER" spotUniqueId="HELPER_HOUSE"/>
+    <npc name="ANIMAL_DEALER" spotUniqueId="ANIMAL_DEALER_SHOP"/>
+</npcs>

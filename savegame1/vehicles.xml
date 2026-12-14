@@ -1,0 +1,941 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<vehicles>
+    <vehicle filename="data/vehicles/train/locomotiveEU/locomotiveEU.xml" uniqueId="vehicle9114901de1061bf0a3babbb9c409d50a" age="24.000000" price="1.000000" farmId="0" propertyState="NONE" operatingTime="185073.859375" selectedObjectIndex="5" subSelectedObjectIndex="1">
+        <component index="1" position="694.458 68.531 158.826" rotation="177.90 14.90 -180.00"/>
+        <configuration name="motor" id="1" isActive="true"/>
+        <configuration name="wheel" id="1" isActive="true"/>
+        <wheels lastConfigId="1"/>
+        <enterable activeCameraIndex="1" isTabbable="false" isLeavingAllowed="true">
+            <camera rotation="-24.00 180.00 0.00" translation="0.000 0.000 16.000" zoom="16.000010" fovY="54.432205"/>
+            <camera rotation="0.00 180.00 0.00" translation="-0.217 3.097 6.078" zoom="6.824807" fovY="60.000000"/>
+        </enterable>
+        <drivable cruiseControl="80" cruiseControlReverse="80" odometerMilage="4105.749512"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="vehicled7a0afb0509862cd0989017602e2093b" inputJointIndex="1"/>
+        </attacherJoints>
+    </vehicle>
+    <vehicle filename="data/vehicles/train/wagonGrainEU/wagonGrainEU.xml" uniqueId="vehicled7a0afb0509862cd0989017602e2093b" age="24.000000" price="1.000000" farmId="0" propertyState="NONE" operatingTime="185073.937500">
+        <component index="1" position="689.948 67.997 174.193" rotation="179.00 20.14 -180.00"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="trailer" id="1" isActive="true"/>
+        <configuration name="cover" id="1" isActive="true"/>
+        <configuration name="wheel" id="1" isActive="true"/>
+        <wheels lastConfigId="1"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="vehicle5a6e52436d26c25bc0508d95b12ea46e" inputJointIndex="1"/>
+        </attacherJoints>
+        <attachable isDetachingBlocked="false"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer doorState="false" tipAnimationTime="0.000000" tipState="0"/>
+        <cover state="0"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/train/wagonSugarbeetsEU/wagonSugarbeetsEU.xml" uniqueId="vehicle5a6e52436d26c25bc0508d95b12ea46e" age="24.000000" price="1.000000" farmId="0" propertyState="NONE" operatingTime="185073.859375">
+        <component index="1" position="683.750 67.685 191.121" rotation="178.96 19.93 -180.00"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="trailer" id="1" isActive="true"/>
+        <configuration name="cover" id="1" isActive="true"/>
+        <configuration name="wheel" id="1" isActive="true"/>
+        <wheels lastConfigId="1"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="vehicleb66d8138d40ae0d1994b5f0fd460c457" inputJointIndex="1"/>
+        </attacherJoints>
+        <attachable isDetachingBlocked="false"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer doorState="false" tipAnimationTime="0.000000" tipState="0"/>
+        <cover state="0"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/train/wagonTimberEU/wagonTimberEU.xml" uniqueId="vehicleb66d8138d40ae0d1994b5f0fd460c457" age="24.000000" price="1.000000" farmId="0" propertyState="NONE" operatingTime="185073.937500">
+        <component index="1" position="675.929 67.271 212.677" rotation="179.03 20.02 -180.00"/>
+        <configuration name="tensionBelts" id="1" isActive="true"/>
+        <configuration name="wheel" id="1" isActive="true"/>
+        <wheels lastConfigId="1"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="vehicle4958178307fb1a9ca1159d9f9f365712" inputJointIndex="1"/>
+        </attacherJoints>
+        <attachable isDetachingBlocked="false"/>
+        <tensionBelts>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+        </tensionBelts>
+        <FS25_UniversalAutoload>
+            <universalAutoload>
+                <currentState tipside="left" loadside="both" materialIndex="1" containerIndex="1" loadingFilter="false" autoCollectionMode="false" useHorizontalLoading="false" loadWidth="0.000000" loadHeight="0.000000" loadLength="0.000000" actualWidth="0.000000" actualLength="0.000000" layerCount="0" layerHeight="0.000000" nextLayerHeight="0.000000" lastLoadLength="0.000000" loadAreaIndex="1"/>
+            </universalAutoload>
+        </FS25_UniversalAutoload>
+    </vehicle>
+    <vehicle filename="data/vehicles/train/wagonWoodChipsEU/wagonWoodChipsEU.xml" uniqueId="vehicle4958178307fb1a9ca1159d9f9f365712" age="24.000000" price="1.000000" farmId="0" propertyState="NONE" operatingTime="185073.937500">
+        <component index="1" position="666.537 66.807 238.472" rotation="178.94 20.08 -180.00"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="trailer" id="1" isActive="true"/>
+        <configuration name="wheel" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <wheels lastConfigId="1"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="vehicle06a7b20b45c7e280f9f36c04443f89f9" inputJointIndex="1"/>
+        </attacherJoints>
+        <attachable isDetachingBlocked="false"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer doorState="false" tipAnimationTime="0.000000" tipState="0"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/train/wagonVehiclesEU/wagonVehiclesEU.xml" uniqueId="vehicle06a7b20b45c7e280f9f36c04443f89f9" age="24.000000" price="1.000000" farmId="0" propertyState="NONE" operatingTime="185073.937500">
+        <component index="1" position="660.328 66.460 255.498" rotation="-178.36 19.98 -180.00"/>
+        <configuration name="tensionBelts" id="1" isActive="true"/>
+        <configuration name="wheel" id="1" isActive="true"/>
+        <wheels lastConfigId="1"/>
+        <attacherJoints comboDirection="-1"/>
+        <attachable isDetachingBlocked="false"/>
+        <tensionBelts>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+            <belt isActive="false"/>
+        </tensionBelts>
+        <FS25_UniversalAutoload>
+            <universalAutoload>
+                <currentState tipside="left" loadside="both" materialIndex="1" containerIndex="1" loadingFilter="false" autoCollectionMode="false" useHorizontalLoading="false" loadWidth="0.000000" loadHeight="0.000000" loadLength="0.000000" actualWidth="0.000000" actualLength="0.000000" layerCount="0" layerHeight="0.000000" nextLayerHeight="0.000000" lastLoadLength="0.000000" loadAreaIndex="1"/>
+            </universalAutoload>
+        </FS25_UniversalAutoload>
+    </vehicle>
+    <vehicle filename="data/objects/pallets/liquidTank/fertilizerTankHelm.xml" uniqueId="vehicle16efa41b6dae8c4d980418526b6c959e" age="11.000000" price="3200.000000" farmId="1" propertyState="OWNED" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-262.231 59.992 77.393" rotation="0.00 2.27 0.00"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <fillUnit>
+            <unit index="1" fillType="LIQUIDFERTILIZER" fillLevel="2000.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <pallet age="0.148089"/>
+    </vehicle>
+    <vehicle filename="data/objects/bigBagPallet/seeds/bigBagPallet_seeds.xml" uniqueId="vehicle073f90488b978ba62d17e557b2657537" age="11.000000" price="1260.000000" farmId="1" propertyState="OWNED" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-264.203 59.993 77.801" rotation="0.54 78.55 0.39"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <fillUnit>
+            <unit index="1" fillType="SEEDS" fillLevel="866.716309"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <pallet age="0.160374"/>
+    </vehicle>
+    <vehicle filename="data/objects/bigBagPallet/chickenFood/bigBagPallet_chickenFood.xml" uniqueId="vehicleb0e5e5829068222e8ee607b787e503d3" age="4.000000" price="1500.000000" farmId="1" propertyState="OWNED" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-181.438 58.931 -6.616" rotation="179.57 -1.72 179.97"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <fillUnit>
+            <unit index="1" fillType="WHEAT" fillLevel="25.208336"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <pallet age="0.672889"/>
+    </vehicle>
+    <vehicle filename="data/objects/bigBag/seeds/bigBag_seeds.xml" uniqueId="vehicle5eff7c908845038327d7835643dfe6ba" age="4.000000" price="1260.000000" farmId="1" propertyState="OWNED" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-259.926 59.992 77.557" rotation="0.00 39.23 -0.00"/>
+        <component index="2" position="-259.926 61.204 77.557" rotation="0.00 39.23 -0.00"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <fillUnit>
+            <unit index="1" fillType="SEEDS" fillLevel="395.641296"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <pallet age="0.400758"/>
+        <attachable isDetachingBlocked="false"/>
+    </vehicle>
+    <vehicle filename="data/objects/bigBag/fertilizer/bigBagHelm_fertilizer.xml" uniqueId="vehicle3c49efb7dafd5201bf2f208276b6d262" age="4.000000" price="1920.000000" farmId="1" propertyState="OWNED" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-258.609 60.324 77.156" rotation="-90.00 71.03 -0.44"/>
+        <component index="2" position="-260.042 60.258 76.657" rotation="-115.12 68.98 2.56"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <fillUnit>
+            <unit index="1" fillType="FERTILIZER" fillLevel="352.901978"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <pallet age="0.041447"/>
+        <attachable isDetachingBlocked="false"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/masseyFerguson/mf8570Header/mf8570Header.xml" uniqueId="vehicle4b69656b17cea4790a798d16ade04a07" age="10.000000" price="30000.000000" farmId="1" propertyState="OWNED" operatingTime="12974.694336">
+        <component index="1" position="-38.618 58.688 412.344" rotation="156.24 1.25 -178.62"/>
+        <configuration name="designColor" id="1" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.085932">
+            <wearNode amount="0.283078"/>
+        </wearable>
+        <cylindered>
+            <movingTool translation="0.280000"/>
+            <movingTool rotation="0.000000"/>
+        </cylindered>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <fruitExtraObjects lastFruitType="WHEAT"/>
+        <cutter cutHeight="0.150000"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/abi/waterTrailer1600/waterTrailer1600.xml" uniqueId="vehiclead2b62bb3318278e0387dcaa055b8188" age="13.000000" price="17000.000000" farmId="1" propertyState="OWNED" operatingTime="3002.269531" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-216.952 59.914 85.616" rotation="-179.67 -15.02 179.19"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="wheel" id="CONTINENTAL_DEFAULT" isActive="true"/>
+        <configuration name="rimColor" id="3" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.481382" wetness="0.000000"/>
+            <dirtNode amount="0.380896" wetness="0.979085" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.979085"/>
+            <dirtNode amount="0.375605" wetness="0.979114" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.979114"/>
+            <dirtNode amount="0.367715" wetness="0.978767" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.978767"/>
+            <dirtNode amount="0.397677" wetness="0.979229" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.979229"/>
+        </washable>
+        <wearable damage="0.016505">
+            <wearNode amount="0.024832"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKMAAA__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="CONTINENTAL_DEFAULT"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer tipState="0"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/farmtech/ddk2400/ddk2400.xml" uniqueId="vehicle551908cc73cdebc3edb3e25dac3879e9" age="10.000000" price="37500.000000" farmId="1" propertyState="OWNED" operatingTime="10418.442383">
+        <component index="1" position="-572.922 60.220 410.133" rotation="-179.08 -83.41 -179.41"/>
+        <component index="2" position="-575.652 61.124 409.828" rotation="-177.63 -87.45 179.14"/>
+        <component index="3" position="-577.389 61.053 409.751" rotation="179.71 -87.45 179.14"/>
+        <configuration name="fillUnit" id="1" isActive="false"/>
+        <configuration name="fillUnit" id="3" isActive="true"/>
+        <configuration name="tensionBelts" id="1" isActive="true"/>
+        <configuration name="trailer" id="1" isActive="false"/>
+        <configuration name="trailer" id="2" isActive="true"/>
+        <configuration name="designColor" id="1" isActive="true"/>
+        <configuration name="baseColor" id="1" isActive="true"/>
+        <configuration name="dischargeable" id="1" isActive="false"/>
+        <configuration name="dischargeable" id="2" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="false"/>
+        <configuration name="fillVolume" id="3" isActive="true"/>
+        <configuration name="designColor2" id="1" isActive="true"/>
+        <configuration name="attacherJoint" id="2" isActive="true"/>
+        <configuration name="cover" id="1" isActive="true"/>
+        <configuration name="cover" id="2" isActive="false"/>
+        <configuration name="wheel" id="DEFAULT_CONTINENTAL_contiHybridHT3" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.956335" wetness="0.000000"/>
+            <dirtNode amount="0.829464" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.829234" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.829383" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.829379" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.829585" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.829583" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.042791">
+            <wearNode amount="0.071283"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKMAAA__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_CONTINENTAL_contiHybridHT3"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer tipSideIndex="2" doorState="false" tipAnimationTime="0.000000" tipState="0"/>
+    </vehicle>
+    <vehicle filename="data/objects/pallets/furnitureStackPallet/furnitureStackPallet.xml" uniqueId="vehicle521dfa1551ab7f2d39e3a39585ec190b" age="8.000000" price="1950.000000" farmId="1" propertyState="OWNED" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-210.114 59.697 120.572" rotation="-8.32 -88.46 8.32"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <fillUnit>
+            <unit index="1" fillType="FURNITURE" fillLevel="1000.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <pallet age="0.061744"/>
+    </vehicle>
+    <vehicle filename="data/objects/pallets/furnitureStackPallet/furnitureStackPallet.xml" uniqueId="vehiclef7ea6d206b6da0b318223d79bceb0f22" age="3.000000" price="1950.000000" farmId="1" propertyState="OWNED" operatingTime="0.000000" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-210.077 59.701 121.971" rotation="-0.91 -88.48 -0.05"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <fillUnit>
+            <unit index="1" fillType="FURNITURE" fillLevel="1000.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <pallet age="0.128295"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/amazone/precea4500/precea4500.xml" uniqueId="vehicle9efa45aee5bd3e0382be75478a658b1e" age="4.000000" price="49500.000000" farmId="1" propertyState="OWNED" operatingTime="2532.104980" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-228.674 60.421 82.580" rotation="85.40 60.23 -0.67"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="cover" id="1" isActive="true"/>
+        <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="wheel" id="BKT_DEFAULT" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="0.875415" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.875523" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.015243">
+            <wearNode amount="0.084434"/>
+        </wearable>
+        <wheels lastConfigId="BKT_DEFAULT"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <foldable foldAnimTime="1.000000" isAllowed="true"/>
+        <fillUnit>
+            <unit index="1" fillType="SEEDS" fillLevel="212.011093"/>
+            <unit index="2" fillType="FERTILIZER" fillLevel="963.296387"/>
+        </fillUnit>
+        <cover state="1"/>
+        <ridgeMarker state="0"/>
+        <sowingMachine selectedSeedFruitType="SOYBEAN" allowsSeedChanging="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/tajfun/egv65AHK_SG/egv65AHK_SG.xml" uniqueId="vehicled669bf5ec779731dc0786a0e476a2ba7" age="13.000000" price="8500.000000" farmId="1" propertyState="OWNED" operatingTime="577.387634" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-245.158 60.287 74.288" rotation="88.43 70.36 0.01"/>
+        <component index="2" position="-244.315 60.548 74.589" rotation="97.74 70.36 0.02"/>
+        <configuration name="handToolHolder" id="1" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.032191" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.002833">
+            <wearNode amount="0.003012"/>
+        </wearable>
+        <handToolHolders>
+            <handToolHolder index="1" uniqueId="2c34dafab9f4fa8aab3f9969b99f056f"/>
+        </handToolHolders>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/deutzFahr/series6C/series6C.xml" uniqueId="vehicle4be5c7f3c0434b099ce5a019cb21535b" age="35.000000" price="105000.000000" farmId="1" propertyState="OWNED" operatingTime="90528.484375" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-220.720 59.691 48.026" rotation="-179.96 44.98 177.67"/>
+        <component index="2" position="-219.724 60.336 47.056" rotation="179.99 44.98 177.60"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="frontloader" id="1" isActive="false"/>
+        <configuration name="frontloader" id="3" isActive="true"/>
+        <configuration name="design" id="1" isActive="true"/>
+        <configuration name="design2" id="1" isActive="true"/>
+        <configuration name="designColor" id="1" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="true"/>
+        <configuration name="motor" id="3" isActive="false"/>
+        <configuration name="motor" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM700" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="0.874549" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.874326" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.874889" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.874747" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.499785">
+            <wearNode amount="0.874202"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKMAAA__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM700"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-52.32 -7763.09 0.00" translation="0.000 0.000 21.400" zoom="21.400002" fovY="54.432205"/>
+            <camera rotation="-4.72 124.95 0.00" translation="0.000 2.550 -0.804" zoom="2.673665" fovY="60.000000"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="DIESEL" fillLevel="57.985184"/>
+            <unit index="2" fillType="DEF" fillLevel="9.698971"/>
+            <unit index="3" fillType="AIR" fillLevel="2381.014160"/>
+        </fillUnit>
+        <drivable cruiseControl="51" cruiseControlReverse="22" odometerMilage="126.201210"/>
+        <aiFieldWorker isActive="false">
+            <strategyFieldCourse lastPosition="18.865785598754883 -288.4842224121094" activeSegmentId="14">
+                <field>
+                    <boundary positions="52.75 -233.25 -64.25 -233.25 -64.25 -355.25 52.75 -355.25 52.75 -233.25"/>
+                </field>
+                <fieldCourseSettings implementWidth="4.700000" numHeadlands="4" headlandsFirst="false" skipNumLines="0" workHeadlands="true" workDirection="-1.000000" workDirectionForceStraightLines="false" workInitialSegment="false" minTurnRadius="8.200000" initialTurnRadiusFactor="1.000000" canTurnBackward="false" allowStraightReversing="true" isVineyardTool="false" isVineyardRowTool="false" headlandTailAvoidance="false" rowSpacing="0.000000" rowSnapAngle="0.000000" rowOffset="0.000000" cornerCutOutSupported="false" toolFrontOffset="-3.539862" toolBackOffset="-12.671596" hasStaticTools="true" toolFullOverlap="true" toolFullOverlapInside="true" segmentExtendedToBoundary="false" segmentHeadlandReverseLines="false" segmentMinOffset="0.000000" segmentMinLength="0.000000" sideOffset="-0.850000" variableSideOffset="true" sideOffsetHeadlandAlternate="false" headlandForcedDirection="1.000000" segmentSplitAngle="25.000000" segmentSplitDistance="10.000000" segmentValidityCheckOffset="0.000000" toolAlwaysActive="false" toolStraighteningSegmentLength="25.343191" toolStraighteningAlwaysActive="false" agentFrontOffset="3.289077" agentBackOffset="0.910923" agentHeight="3.400000"/>
+                <segments>
+                    <segment segmentId="1" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="2" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="3" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="4" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="5" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="6" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="7" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="8" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="9" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="10" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="11" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="12" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="13" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="14" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="15" used="true" lineGroupIndex="1"/>
+                    <segment segmentId="16" used="true" lineGroupIndex="1"/>
+                    <segment segmentId="17" used="true" lineGroupIndex="1"/>
+                    <segment segmentId="17" used="true" lineGroupIndex="1"/>
+                    <segment segmentId="18" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="19" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="20" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="21" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="22" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="23" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="24" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="25" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="26" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="27" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="28" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="29" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="30" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="31" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="32" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="33" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                </segments>
+            </strategyFieldCourse>
+        </aiFieldWorker>
+        <aiJobVehicle isAIStartAllowed="true">
+            <lastJob type="FIELDWORK">
+                <parameter name="vehicle" vehicleUniqueId="vehicle4be5c7f3c0434b099ce5a019cb21535b"/>
+                <parameter name="positionAngle" x="49.219959" z="-275.774994" angle="0.000000"/>
+            </lastJob>
+        </aiJobVehicle>
+        <aiAutomaticSteering courseWasActive="true" isOnField="true"/>
+        <aiModeSelection currentMode="WORKER"/>
+        <attacherJoints comboDirection="-1"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/lemken/titan18/titan18.xml" uniqueId="vehicled6bbb549e12a191533979ab88a4bef81" age="11.000000" price="59000.000000" farmId="1" propertyState="OWNED" operatingTime="21738.037109" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-241.904 60.049 78.954" rotation="-3.78 -70.99 4.38"/>
+        <component index="2" position="-247.670 61.072 80.908" rotation="1.22 -70.99 4.38"/>
+        <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TH400" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="0.874693" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.874906" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.153770">
+            <wearNode amount="0.733004"/>
+        </wearable>
+        <cylindered>
+            <movingTool animationTime="1.000000"/>
+        </cylindered>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TH400"/>
+        <attachable lowerAnimTime="0.000000" isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <foldable foldAnimTime="0.000000" isAllowed="true"/>
+        <plow rotationMax="true" turnAnimTime="1.000000"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/vaderstad/rexius1230/rexius1230.xml" uniqueId="vehicled9ce1466fc6b63e37fab1d7dcd1d1317" age="4.000000" price="46500.000000" farmId="1" propertyState="OWNED" operatingTime="990.064026" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-228.611 60.745 75.532" rotation="6.94 -59.67 0.01"/>
+        <component index="2" position="-226.631 61.068 74.966" rotation="-88.88 29.81 2.24"/>
+        <component index="3" position="-224.173 61.164 73.606" rotation="-88.88 29.82 2.24"/>
+        <component index="4" position="-227.148 61.068 74.083" rotation="88.87 -30.81 -177.73"/>
+        <component index="5" position="-224.758 61.164 72.606" rotation="88.87 -30.81 -177.73"/>
+        <configuration name="inputAttacherJoint" id="1" isActive="true"/>
+        <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="wheel" id="TRELLEBORG_DEFAULT" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.588610" wetness="0.000000"/>
+            <dirtNode amount="0.398014" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.398454" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.398011" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.398616" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.005936">
+            <wearNode amount="0.048430"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKTIQH__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="TRELLEBORG_DEFAULT"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <foldable foldAnimTime="1.000000" isAllowed="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/claas/w600/w600.xml" uniqueId="vehicle2eb9ccb8af268a99116c6ab220eb6429" age="10.000000" price="1000.000000" farmId="1" propertyState="OWNED" operatingTime="5780.269043" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-246.198 60.168 58.170" rotation="89.99 -63.62 0.01"/>
+        <configuration name="design" id="1" isActive="true"/>
+        <configuration name="designColor" id="1" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.816125" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.035904">
+            <wearNode amount="0.076507"/>
+        </wearable>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/masseyFerguson/mf8570/mf8570.xml" uniqueId="vehicleb2fa68d59af3cb3145b7b989010dc6db" age="10.000000" price="104500.000000" farmId="1" propertyState="OWNED" operatingTime="13036.959961" selectedObjectIndex="2" subSelectedObjectIndex="1">
+        <component index="1" position="-38.696 57.247 417.494" rotation="177.28 1.25 -178.62"/>
+        <component index="2" position="-38.749 57.840 419.235" rotation="177.29 1.27 -178.27"/>
+        <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="motor" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM600" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.100768" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.100741" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.100900" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.100216" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.090547">
+            <wearNode amount="0.281432"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKMAAA__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM600"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-41.66 515.78 0.00" translation="0.000 0.000 28.200" zoom="28.200008" fovY="54.432205"/>
+            <camera rotation="-18.94 178.17 0.00" translation="0.694 3.199 2.470" zoom="4.100444" fovY="75.000008"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+            <unit index="2" fillType="DIESEL" fillLevel="157.953995"/>
+        </fillUnit>
+        <drivable cruiseControl="27" cruiseControlReverse="15" odometerMilage="35.198360"/>
+        <aiFieldWorker isActive="false"/>
+        <aiJobVehicle isAIStartAllowed="true">
+            <lastJob type="FIELDWORK">
+                <parameter name="vehicle"/>
+                <parameter name="positionAngle" x="-826.096924" z="-172.509003" angle="4.712389"/>
+            </lastJob>
+        </aiJobVehicle>
+        <aiAutomaticSteering courseWasActive="true" isOnField="false">
+            <steeringFieldCourse>
+                <field>
+                    <boundary positions="-5.75 311.75 9.25 312.75 8.75 489.25 -83.25 494.75 -82.75 311.75 -5.75 311.75"/>
+                </field>
+                <fieldCourseSettings implementWidth="6.000000" numHeadlands="2" headlandsFirst="true" skipNumLines="0" workHeadlands="true" workDirection="-1.000000" workDirectionForceStraightLines="false" workInitialSegment="true" minTurnRadius="5.457737" initialTurnRadiusFactor="1.000000" canTurnBackward="true" allowStraightReversing="false" isVineyardTool="false" isVineyardRowTool="false" headlandTailAvoidance="false" rowSpacing="0.000000" rowSnapAngle="0.000000" rowOffset="0.000000" cornerCutOutSupported="true" toolFrontOffset="2.530635" toolBackOffset="2.280635" hasStaticTools="true" toolFullOverlap="false" toolFullOverlapInside="false" segmentExtendedToBoundary="false" segmentHeadlandReverseLines="false" segmentMinOffset="0.000000" segmentMinLength="0.000000" sideOffset="0.000000" variableSideOffset="false" sideOffsetHeadlandAlternate="false" headlandForcedDirection="1.000000" segmentSplitAngle="25.000000" segmentSplitDistance="10.000000" segmentValidityCheckOffset="0.000000" toolAlwaysActive="false" toolStraighteningSegmentLength="4.561270" toolStraighteningAlwaysActive="false" agentFrontOffset="4.700684" agentBackOffset="6.191700" agentHeight="3.900000"/>
+                <workedLines indices="1 2 3 4 5 6 7 8 9 10 11 12 13 14 16 17 19"/>
+            </steeringFieldCourse>
+        </aiAutomaticSteering>
+        <aiModeSelection currentMode="STEERING_ASSIST">
+            <settings>
+                <worker implementWidth="60.000000" numHeadlands="2" workDirection="-57" workHeadlands="true" headlandFirst="true" skipNumLines="0"/>
+                <steering_assist implementWidth="60.000000" numHeadlands="2" workDirection="-57" sideOffset="0.000000" showLines="true" cruiseControl="false"/>
+            </settings>
+        </aiModeSelection>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="vehicle4b69656b17cea4790a798d16ade04a07" inputJointIndex="1"/>
+        </attacherJoints>
+        <dischargeable isAllowed="true"/>
+        <foldable foldAnimTime="0.000000" isAllowed="true"/>
+        <combine isSwathActive="false" workedHectars="11.528625" numAttachedCutters="1"/>
+        <pipe state="2" isStateChangeAllowed="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/kuhn/prolander7500/prolander7500.xml" uniqueId="vehicleac5d3801140da5a87faba3f8b03c31cb" age="11.000000" price="50500.000000" farmId="1" propertyState="OWNED" operatingTime="32748.845703">
+        <component index="1" position="-263.252 59.292 -206.357" rotation="-79.58 84.70 -76.89"/>
+        <component index="2" position="-264.477 61.521 -207.336" rotation="89.04 5.21 92.64"/>
+        <component index="3" position="-264.509 61.656 -205.844" rotation="-89.04 -5.21 -87.36"/>
+        <component index="4" position="-259.459 59.860 -206.327" rotation="-69.16 83.42 -78.76"/>
+        <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_AW309" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="0.874750" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.874698" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.099173" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.152314" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.245308">
+            <wearNode amount="1.000000"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKMAAA__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_AW309"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <foldable foldAnimTime="1.000000" isAllowed="true"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/fiat/series90/series90.xml" uniqueId="vehicle5f1ae2c26578d09523f1a686322d4b74" age="27.000000" price="75000.000000" farmId="1" propertyState="OWNED" operatingTime="82779.414062" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-208.518 59.325 59.039" rotation="-0.79 -17.68 -2.40"/>
+        <component index="2" position="-208.908 60.032 60.356" rotation="-0.80 -17.68 -2.38"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="frontloader" id="1" isActive="false"/>
+        <configuration name="frontloader" id="3" isActive="true"/>
+        <configuration name="design" id="1" isActive="true"/>
+        <configuration name="design" id="2" isActive="false"/>
+        <configuration name="motor" id="1" isActive="false"/>
+        <configuration name="motor" id="2" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM600" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="0.874393" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000003" wetness="0.000000"/>
+            <dirtNode amount="0.874516" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.874511" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.874361" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.247401">
+            <wearNode amount="0.578125"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKMAAA__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM600"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-30.71 148.41 0.00" translation="0.000 0.000 23.400" zoom="23.400009" fovY="54.432205"/>
+            <camera rotation="-20.00 180.00 0.00" translation="0.000 2.550 -1.100" zoom="2.777149" fovY="60.000000"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="DIESEL" fillLevel="131.990692"/>
+            <unit index="2" fillType="AIR" fillLevel="1171.568604"/>
+        </fillUnit>
+        <drivable cruiseControl="42" cruiseControlReverse="25" odometerMilage="76.813576"/>
+        <aiFieldWorker isActive="false"/>
+        <aiJobVehicle isAIStartAllowed="true">
+            <lastJob type="FIELDWORK">
+                <parameter name="vehicle"/>
+                <parameter name="positionAngle" x="-235.682220" z="-88.663765" angle="1.570796"/>
+            </lastJob>
+        </aiJobVehicle>
+        <aiAutomaticSteering courseWasActive="true" isOnField="false"/>
+        <aiModeSelection currentMode="WORKER"/>
+        <attacherJoints comboDirection="-1"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/grimme/ventor4150/ventor4150.xml" uniqueId="vehicle85d48d3ea4f566fc991a31880e447f2f" age="0.000000" price="599000.000000" farmId="1" propertyState="MISSION" operatingTime="205424.468750" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="34.203 58.388 -33.078" rotation="6.97 -36.51 -8.51"/>
+        <component index="2" position="37.988 59.912 -37.830" rotation="6.96 -36.51 -8.52"/>
+        <component index="3" position="31.045 60.240 -28.488" rotation="-12.90 -36.51 -8.51"/>
+        <configuration name="folding" id="1" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="motor" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM900" isActive="true"/>
+        <washable>
+            <dirtNode amount="1.000000" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.356534" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.172096" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.499904" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.500845" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.008529" wetness="0.000000"/>
+            <dirtNode amount="1.000000" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.018312" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.000000">
+            <wearNode amount="0.456686"/>
+        </wearable>
+        <cylindered>
+            <movingTool rotation="-25.000000"/>
+            <movingTool rotation="38.300533"/>
+        </cylindered>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM900"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-56.19 -4868.72 0.00" translation="0.000 0.000 30.400" zoom="30.400000" fovY="54.432205"/>
+            <camera rotation="-32.85 222.11 0.00" translation="0.000 3.764 3.502" zoom="5.141118" fovY="75.000008"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+            <unit index="2" fillType="DIESEL" fillLevel="602.952942"/>
+            <unit index="3" fillType="DEF" fillLevel="32.999912"/>
+        </fillUnit>
+        <drivable cruiseControl="27" cruiseControlReverse="15" odometerMilage="12.924770"/>
+        <aiFieldWorker isActive="false">
+            <strategyFieldCourse lastPosition="37.15732955932617 -107.50650024414062">
+                <field>
+                    <boundary positions="470.25 -124.75 471.25 -100.75 486.75 -50.75 22.75 -51.25 22.25 -124.75 470.25 -124.75"/>
+                </field>
+                <fieldCourseSettings implementWidth="3.300000" numHeadlands="6" headlandsFirst="true" skipNumLines="0" workHeadlands="true" workDirection="-1.000000" workDirectionForceStraightLines="false" workInitialSegment="true" minTurnRadius="6.687830" initialTurnRadiusFactor="1.000000" canTurnBackward="true" allowStraightReversing="false" isVineyardTool="false" isVineyardRowTool="false" headlandTailAvoidance="true" rowSpacing="0.000000" rowSnapAngle="0.000000" rowOffset="0.000000" cornerCutOutSupported="true" toolFrontOffset="11.426651" toolBackOffset="9.087490" hasStaticTools="true" toolFullOverlap="false" toolFullOverlapInside="false" segmentExtendedToBoundary="false" segmentHeadlandReverseLines="false" segmentMinOffset="0.000000" segmentMinLength="0.000000" sideOffset="0.000000" variableSideOffset="false" sideOffsetHeadlandAlternate="false" headlandForcedDirection="1.000000" segmentSplitAngle="25.000000" segmentSplitDistance="10.000000" segmentValidityCheckOffset="0.000000" toolAlwaysActive="false" toolStraighteningSegmentLength="18.174980" toolStraighteningAlwaysActive="false" agentFrontOffset="10.550000" agentBackOffset="4.550000" agentHeight="4.250000"/>
+                <segments>
+                    <segment segmentId="1" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="2" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="3" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="4" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="5" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="6" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="7" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="8" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="9" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="10" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="11" used="false" lineGroupIndex="1"/>
+                    <segment segmentId="12" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="13" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="14" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="14" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="15" used="true" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="16" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="16" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="17" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="18" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="19" used="false" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="20" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="21" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="22" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="22" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="23" used="false" isHeadlandSegment="true" headlandIndex="3"/>
+                    <segment segmentId="24" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="24" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="25" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="26" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="27" used="false" isHeadlandSegment="true" headlandIndex="4"/>
+                    <segment segmentId="28" used="false" isHeadlandSegment="true" headlandIndex="5"/>
+                    <segment segmentId="29" used="false" isHeadlandSegment="true" headlandIndex="5"/>
+                    <segment segmentId="30" used="false" isHeadlandSegment="true" headlandIndex="5"/>
+                    <segment segmentId="30" used="false" isHeadlandSegment="true" headlandIndex="5"/>
+                    <segment segmentId="31" used="false" isHeadlandSegment="true" headlandIndex="5"/>
+                    <segment segmentId="32" used="false" isHeadlandSegment="true" headlandIndex="6"/>
+                    <segment segmentId="32" used="false" isHeadlandSegment="true" headlandIndex="6"/>
+                    <segment segmentId="33" used="false" isHeadlandSegment="true" headlandIndex="6"/>
+                    <segment segmentId="34" used="false" isHeadlandSegment="true" headlandIndex="6"/>
+                    <segment segmentId="35" used="false" isHeadlandSegment="true" headlandIndex="6"/>
+                </segments>
+            </strategyFieldCourse>
+        </aiFieldWorker>
+        <aiJobVehicle isAIStartAllowed="true">
+            <lastJob type="FIELDWORK">
+                <parameter name="vehicle" vehicleUniqueId="vehicle85d48d3ea4f566fc991a31880e447f2f"/>
+                <parameter name="positionAngle" x="23.395258" z="-51.458881" angle="1.570796"/>
+            </lastJob>
+        </aiJobVehicle>
+        <aiAutomaticSteering courseWasActive="true" isOnField="false">
+            <steeringFieldCourse>
+                <field>
+                    <boundary positions="470.25 -124.75 471.25 -100.75 486.75 -50.75 22.75 -51.25 22.25 -124.75 470.25 -124.75"/>
+                </field>
+                <fieldCourseSettings implementWidth="3.300000" numHeadlands="6" headlandsFirst="true" skipNumLines="0" workHeadlands="true" workDirection="-1.000000" workDirectionForceStraightLines="false" workInitialSegment="true" minTurnRadius="6.687830" initialTurnRadiusFactor="1.000000" canTurnBackward="true" allowStraightReversing="false" isVineyardTool="false" isVineyardRowTool="false" headlandTailAvoidance="true" rowSpacing="0.000000" rowSnapAngle="0.000000" rowOffset="0.000000" cornerCutOutSupported="true" toolFrontOffset="11.426651" toolBackOffset="9.087490" hasStaticTools="true" toolFullOverlap="false" toolFullOverlapInside="false" segmentExtendedToBoundary="false" segmentHeadlandReverseLines="false" segmentMinOffset="0.000000" segmentMinLength="0.000000" sideOffset="0.000000" variableSideOffset="false" sideOffsetHeadlandAlternate="false" headlandForcedDirection="1.000000" segmentSplitAngle="25.000000" segmentSplitDistance="10.000000" segmentValidityCheckOffset="0.000000" toolAlwaysActive="false" toolStraighteningSegmentLength="18.174980" toolStraighteningAlwaysActive="false" agentFrontOffset="10.550000" agentBackOffset="4.550000" agentHeight="4.250000"/>
+                <workedLines indices="1 2 3 4 5 6 7 8 9 10 20 24 25 26 27 28 30 32 35"/>
+            </steeringFieldCourse>
+        </aiAutomaticSteering>
+        <aiModeSelection currentMode="STEERING_ASSIST">
+            <settings>
+                <worker implementWidth="33.000000" numHeadlands="6" workDirection="-57" workHeadlands="true" headlandFirst="true" skipNumLines="0"/>
+                <steering_assist implementWidth="33.000000" numHeadlands="6" workDirection="-57" sideOffset="0.000000" showLines="true" cruiseControl="false"/>
+            </settings>
+        </aiModeSelection>
+        <crabSteering state="1"/>
+        <attacherJoints comboDirection="-1"/>
+        <dischargeable isAllowed="true"/>
+        <foldable foldAnimTime="0.083000" isAllowed="true"/>
+        <combine workedHectars="3.310275" numAttachedCutters="1"/>
+        <pipe state="1" isStateChangeAllowed="true"/>
+        <fruitExtraObjects lastFruitType="POTATO"/>
+        <cutter cutHeight="0.150000"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/caseIH/puma/puma.xml" uniqueId="vehicle92f4e9366271220c838d728d145ff1eb" age="0.000000" price="254000.000000" farmId="1" propertyState="MISSION" operatingTime="217172.515625" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-580.756 60.127 409.655" rotation="179.68 -88.80 179.98"/>
+        <component index="2" position="-582.166 60.990 409.626" rotation="179.70 -88.80 179.96"/>
+        <configuration name="cylindered" id="1" isActive="true"/>
+        <configuration name="frontloader" id="1" isActive="true"/>
+        <configuration name="motor" id="1" isActive="false"/>
+        <configuration name="motor" id="3" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM900" isActive="true"/>
+        <configuration name="design" id="1" isActive="true"/>
+        <configuration name="design2" id="1" isActive="true"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="attacherJoint" id="1" isActive="true"/>
+        <configuration name="design3" id="1" isActive="true"/>
+        <configuration name="rimColor" id="1" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.264184" wetness="0.000000"/>
+            <dirtNode amount="0.349731" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349553" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349469" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349578" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.000000">
+            <wearNode amount="0.320712"/>
+        </wearable>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM900"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-57.65 -155.81 0.00" translation="0.000 0.000 38.200" zoom="38.200001" fovY="54.432205"/>
+            <camera rotation="-21.43 165.45 0.00" translation="0.000 3.000 -1.040" zoom="3.175164" fovY="60.000000"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="DIESEL" fillLevel="340.989044"/>
+            <unit index="2" fillType="DEF" fillLevel="41.999847"/>
+            <unit index="3" fillType="AIR" fillLevel="2274.980469"/>
+        </fillUnit>
+        <drivable cruiseControl="53" cruiseControlReverse="33" odometerMilage="23.101383"/>
+        <aiFieldWorker isActive="false"/>
+        <aiJobVehicle isAIStartAllowed="true"/>
+        <aiAutomaticSteering courseWasActive="true" isOnField="false"/>
+        <aiModeSelection currentMode="WORKER"/>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="2" moveDown="false" attachedVehicleUniqueId="vehicle551908cc73cdebc3edb3e25dac3879e9" inputJointIndex="1"/>
+        </attacherJoints>
+    </vehicle>
+    <vehicle filename="data/vehicles/rudolphSohn/tdk301RA/tdk301RA.xml" uniqueId="vehiclee1ca93e8976ba64b885f13393ad2a73c" age="0.000000" price="43500.000000" farmId="1" propertyState="MISSION" operatingTime="222680.046875" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-601.119 60.239 401.528" rotation="-179.58 -66.16 -179.96"/>
+        <configuration name="fillUnit" id="1" isActive="false"/>
+        <configuration name="fillUnit" id="2" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="false"/>
+        <configuration name="fillVolume" id="2" isActive="true"/>
+        <configuration name="trailer" id="1" isActive="true"/>
+        <configuration name="designColor" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TwinRadial" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.092055" wetness="0.000000"/>
+            <dirtNode amount="0.349969" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.350049" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349822" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349821" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.000000">
+            <wearNode amount="0.142812"/>
+        </wearable>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TwinRadial"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer tipSideIndex="1" doorState="false" tipAnimationTime="0.000000" tipState="0"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/rudolphSohn/tdk301RA/tdk301RA.xml" uniqueId="vehicle03584e064719c0035fbea68d5b5fb2af" age="0.000000" price="43500.000000" farmId="1" propertyState="MISSION" operatingTime="114832.242188" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-547.084 60.239 410.091" rotation="0.42 -62.58 0.03"/>
+        <configuration name="fillUnit" id="1" isActive="false"/>
+        <configuration name="fillUnit" id="2" isActive="true"/>
+        <configuration name="fillVolume" id="1" isActive="false"/>
+        <configuration name="fillVolume" id="2" isActive="true"/>
+        <configuration name="trailer" id="1" isActive="true"/>
+        <configuration name="designColor" id="1" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TwinRadial" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.108519" wetness="0.000000"/>
+            <dirtNode amount="0.349961" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349945" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349807" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.349891" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.000000">
+            <wearNode amount="0.168289"/>
+        </wearable>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TwinRadial"/>
+        <attachable isDetachingBlocked="false"/>
+        <attacherJoints comboDirection="-1"/>
+        <fillUnit>
+            <unit index="1" fillType="UNKNOWN" fillLevel="0.000000"/>
+        </fillUnit>
+        <dischargeable isAllowed="true"/>
+        <trailer tipSideIndex="1" doorState="false" tipAnimationTime="0.000000" tipState="0"/>
+    </vehicle>
+    <vehicle filename="data/vehicles/challenger/mt655/mt655.xml" uniqueId="vehicleaf906d97d79013d7b5a09bfbd35314b6" age="1.000000" price="83620.000000" farmId="1" propertyState="OWNED" operatingTime="5198.186523" selectedObjectIndex="1" subSelectedObjectIndex="1">
+        <component index="1" position="-256.904 59.092 -206.182" rotation="-78.59 83.42 -78.71"/>
+        <component index="2" position="-255.005 59.815 -206.219" rotation="-79.18 83.06 -79.31"/>
+        <configuration name="fillUnit" id="1" isActive="true"/>
+        <configuration name="design" id="1" isActive="true"/>
+        <configuration name="attacherJoint" id="8" isActive="true"/>
+        <configuration name="motor" id="1" isActive="false"/>
+        <configuration name="motor" id="4" isActive="true"/>
+        <configuration name="wheel" id="DEFAULT_TRELLEBORG_TM900" isActive="true"/>
+        <washable>
+            <dirtNode amount="0.765846" wetness="0.000000"/>
+            <dirtNode amount="0.615967" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.616323" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.616079" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+            <dirtNode amount="0.615884" wetness="0.000000" snowScale="0.000000"/>
+            <dirtNode amount="0.000000" wetness="0.000000"/>
+        </washable>
+        <wearable damage="0.033423">
+            <wearNode amount="0.069929"/>
+        </wearable>
+        <licensePlates variation="1" characters="ZLKMAAA__" colorIndex="1" placementIndex="1"/>
+        <wheels lastConfigId="DEFAULT_TRELLEBORG_TM900"/>
+        <enterable activeCameraIndex="1" isTabbable="true" isLeavingAllowed="true">
+            <camera rotation="-20.00 180.00 0.00" translation="0.000 0.000 6.500" zoom="6.500010" fovY="54.432205"/>
+            <camera rotation="-18.00 180.00 0.00" translation="0.000 2.745 -0.628" zoom="2.815433" fovY="60.000000"/>
+        </enterable>
+        <fillUnit>
+            <unit index="1" fillType="DIESEL" fillLevel="412.993347"/>
+            <unit index="2" fillType="AIR" fillLevel="3857.768799"/>
+        </fillUnit>
+        <drivable cruiseControl="40" cruiseControlReverse="12" odometerMilage="20.020350"/>
+        <aiFieldWorker isActive="false">
+            <strategyFieldCourse lastPosition="-738.801025390625 -158.55384826660156">
+                <field>
+                    <boundary positions="-564.25 -154.75 -741.25 -154.75 -744.25 -184.75 -563.25 -184.75 -564.25 -154.75"/>
+                </field>
+                <fieldCourseSettings implementWidth="7.600000" numHeadlands="2" headlandsFirst="false" skipNumLines="0" workHeadlands="true" workDirection="-1.000000" workDirectionForceStraightLines="false" workInitialSegment="false" minTurnRadius="5.599372" initialTurnRadiusFactor="1.000000" canTurnBackward="false" allowStraightReversing="true" isVineyardTool="false" isVineyardRowTool="false" headlandTailAvoidance="false" rowSpacing="0.000000" rowSnapAngle="0.000000" rowOffset="0.000000" cornerCutOutSupported="false" toolFrontOffset="-4.423956" toolBackOffset="-7.923080" hasStaticTools="false" toolFullOverlap="false" toolFullOverlapInside="false" segmentExtendedToBoundary="false" segmentHeadlandReverseLines="false" segmentMinOffset="0.000000" segmentMinLength="0.000000" sideOffset="0.000000" variableSideOffset="false" sideOffsetHeadlandAlternate="false" headlandForcedDirection="1.000000" segmentSplitAngle="45.000000" segmentSplitDistance="10.000000" segmentValidityCheckOffset="0.000000" toolAlwaysActive="false" toolStraighteningSegmentLength="15.846161" toolStraighteningAlwaysActive="false" agentFrontOffset="4.446639" agentBackOffset="1.053361" agentHeight="3.600000"/>
+                <segments>
+                    <segment segmentId="1" used="true" lineGroupIndex="1"/>
+                    <segment segmentId="2" used="true" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="3" used="false" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="4" used="true" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="5" used="true" isHeadlandSegment="true" headlandIndex="1"/>
+                    <segment segmentId="6" used="true" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="7" used="true" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="8" used="true" isHeadlandSegment="true" headlandIndex="2"/>
+                    <segment segmentId="9" used="true" isHeadlandSegment="true" headlandIndex="2"/>
+                </segments>
+            </strategyFieldCourse>
+        </aiFieldWorker>
+        <aiJobVehicle isAIStartAllowed="true">
+            <lastJob type="FIELDWORK">
+                <parameter name="vehicle" vehicleUniqueId="vehicleaf906d97d79013d7b5a09bfbd35314b6"/>
+                <parameter name="positionAngle" x="-568.134460" z="-183.933121" angle="4.310963"/>
+            </lastJob>
+        </aiJobVehicle>
+        <aiAutomaticSteering courseWasActive="false" isOnField="false">
+            <lastActiveSteeringFieldCourse>
+                <field>
+                    <boundary positions="66.25 748.75 -14.75 748.75 -14.75 673.25 80.25 674.25 66.25 748.75"/>
+                </field>
+                <fieldCourseSettings implementWidth="7.600000" numHeadlands="2" headlandsFirst="false" skipNumLines="0" workHeadlands="true" workDirection="-1.000000" workDirectionForceStraightLines="false" workInitialSegment="false" minTurnRadius="5.599372" initialTurnRadiusFactor="1.000000" canTurnBackward="false" allowStraightReversing="true" isVineyardTool="false" isVineyardRowTool="false" headlandTailAvoidance="false" rowSpacing="0.000000" rowSnapAngle="0.000000" rowOffset="0.000000" cornerCutOutSupported="false" toolFrontOffset="-4.423949" toolBackOffset="-7.923073" hasStaticTools="false" toolFullOverlap="false" toolFullOverlapInside="false" segmentExtendedToBoundary="false" segmentHeadlandReverseLines="false" segmentMinOffset="0.000000" segmentMinLength="0.000000" sideOffset="0.000000" variableSideOffset="false" sideOffsetHeadlandAlternate="false" headlandForcedDirection="1.000000" segmentSplitAngle="45.000000" segmentSplitDistance="10.000000" segmentValidityCheckOffset="0.000000" toolAlwaysActive="false" toolStraighteningSegmentLength="15.846146" toolStraighteningAlwaysActive="false" agentFrontOffset="4.446639" agentBackOffset="1.053361" agentHeight="3.200000"/>
+                <workedLines indices="1 2 3 4 5 6 8 10 11 13"/>
+            </lastActiveSteeringFieldCourse>
+        </aiAutomaticSteering>
+        <aiModeSelection currentMode="WORKER">
+            <settings>
+                <worker implementWidth="76.000000" numHeadlands="2" workDirection="-57" workHeadlands="true" headlandFirst="false" skipNumLines="0"/>
+                <steering_assist implementWidth="76.000000" numHeadlands="2" workDirection="-57" sideOffset="0.000000" showLines="true" cruiseControl="false"/>
+            </settings>
+        </aiModeSelection>
+        <attacherJoints comboDirection="-1">
+            <attachedImplement jointIndex="1" moveDown="false" attachedVehicleUniqueId="vehicleac5d3801140da5a87faba3f8b03c31cb" inputJointIndex="1"/>
+        </attacherJoints>
+    </vehicle>
+</vehicles>

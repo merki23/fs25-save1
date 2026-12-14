@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<treePlant>
+    <tree treeType="RAVAGED" position="-289.0000 57.0233 653.0000" rotation="0.0000 -44.2530 0.0000" growthStateI="1" isGrowing="false" splitShapeFileId="1"/>
+    <tree treeType="RAVAGED" position="-303.0000 57.2140 674.0000" rotation="180.0000 -86.4720 180.0000" growthStateI="1" isGrowing="false" splitShapeFileId="2"/>
+    <tree treeType="RAVAGED" position="-297.0000 57.1440 667.0000" rotation="0.0000 -88.5159 0.0000" growthStateI="1" isGrowing="false" splitShapeFileId="3"/>
+    <tree treeType="RAVAGED" position="-313.0000 57.5564 673.0000" rotation="180.0000 -27.9640 180.0000" growthStateI="1" isGrowing="false" splitShapeFileId="4"/>
+    <tree treeType="RAVAGED" position="-299.0000 56.9261 686.0000" rotation="0.0000 3.9968 0.0000" growthStateI="1" isGrowing="false" splitShapeFileId="5"/>
+    <tree treeType="RAVAGED" position="-314.0000 57.2218 689.0000" rotation="180.0000 46.2660 -180.0000" growthStateI="1" isGrowing="false" splitShapeFileId="6"/>
+    <tree treeType="RAVAGED" position="-305.0000 56.9339 693.0000" rotation="180.0000 -78.0990 180.0000" growthStateI="1" isGrowing="false" splitShapeFileId="7"/>
+    <tree treeType="RAVAGED" position="-282.0000 56.7977 707.0000" rotation="0.0000 49.9460 0.0000" growthStateI="1" isGrowing="false" splitShapeFileId="8"/>
+    <tree treeType="RAVAGED" position="-304.0000 56.7626 704.0000" rotation="0.0000 15.6061 0.0000" growthStateI="1" isGrowing="false" splitShapeFileId="9"/>
+    <tree treeType="RAVAGED" position="-296.0000 56.8171 721.0000" rotation="180.0000 -52.7900 180.0000" growthStateI="1" isGrowing="false" splitShapeFileId="10"/>
+</treePlant>

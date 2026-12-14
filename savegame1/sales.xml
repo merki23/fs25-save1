@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<sales>
+    <item timeLeft="13" isGenerated="true" xmlFilename="data/vehicles/bergmann/shuttle490S/shuttle490S.xml" age="18" price="80498" damage="0.302238" wear="0.764234" operatingTime="45282.046875"/>
+    <item timeLeft="30" isGenerated="true" xmlFilename="data/vehicles/westtech/c550/c550.xml" age="18" price="19344" damage="0.486290" wear="0.954964" operatingTime="47289.109375"/>
+</sales>

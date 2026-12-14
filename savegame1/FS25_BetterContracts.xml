@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<BetterContracts debug="false" ferment="false" forcePlow="false" hideMission="false" stayNew="false" finishField="false" maxActive="10" reward="1.000000" rewardMow="1.000000" lease="1.000000" deliver="0.940000" deliverBale="0.900000" fieldCompletion="0.950000" refreshMP="1" lazyNPC="false" discount="false" hard="false">
+    <generation interval="1" genSingle="false" genGrain="true" genRoot="true" genGreen="true" genVegetable="true" genTree="true" genDead="true" genRock="true"/>
+</BetterContracts>

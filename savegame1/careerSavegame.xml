@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<careerSavegame revision="2" valid="true">
+    <settings>
+        <savegameName>Моє збереження</savegameName>
+        <creationDate>2026-12-06</creationDate>
+        <mapId>MapEU</mapId>
+        <mapTitle>Zielonka</mapTitle>
+        <saveDateFormatted>14/12/2026</saveDateFormatted>
+        <saveDate>2026-12-14</saveDate>
+        <initialMoney>100000</initialMoney>
+        <initialLoan>100000</initialLoan>
+        <economicDifficulty>HARD</economicDifficulty>
+        <hasInitiallyOwnedFarmlands>false</hasInitiallyOwnedFarmlands>
+        <loadDefaultFarm>false</loadDefaultFarm>
+        <startWithGuidedTour>false</startWithGuidedTour>
+        <trafficEnabled>false</trafficEnabled>
+        <stopAndGoBraking>true</stopAndGoBraking>
+        <trailerFillLimit>false</trailerFillLimit>
+        <automaticMotorStartEnabled>true</automaticMotorStartEnabled>
+        <growthMode>1</growthMode>
+        <plannedDaysPerPeriod>1</plannedDaysPerPeriod>
+        <fruitDestruction>true</fruitDestruction>
+        <plowingRequiredEnabled>false</plowingRequiredEnabled>
+        <stonesEnabled>true</stonesEnabled>
+        <weedsEnabled>true</weedsEnabled>
+        <limeRequired>true</limeRequired>
+        <isSnowEnabled>true</isSnowEnabled>
+        <fuelUsage>2</fuelUsage>
+        <helperBuyFuel>true</helperBuyFuel>
+        <helperBuySeeds>true</helperBuySeeds>
+        <helperBuyFertilizer>true</helperBuyFertilizer>
+        <helperSlurrySource>2</helperSlurrySource>
+        <helperManureSource>2</helperManureSource>
+        <densityMapRevision>4</densityMapRevision>
+        <terrainTextureRevision>1</terrainTextureRevision>
+        <terrainLodTextureRevision>2</terrainLodTextureRevision>
+        <splitShapesRevision>2</splitShapesRevision>
+        <tipCollisionRevision>2</tipCollisionRevision>
+        <placementCollisionRevision>2</placementCollisionRevision>
+        <navigationCollisionRevision>2</navigationCollisionRevision>
+        <mapDensityMapRevision>1</mapDensityMapRevision>
+        <mapTerrainTextureRevision>1</mapTerrainTextureRevision>
+        <mapTerrainLodTextureRevision>1</mapTerrainLodTextureRevision>
+        <mapSplitShapesRevision>1</mapSplitShapesRevision>
+        <mapTipCollisionRevision>1</mapTipCollisionRevision>
+        <mapPlacementCollisionRevision>1</mapPlacementCollisionRevision>
+        <mapNavigationCollisionRevision>1</mapNavigationCollisionRevision>
+        <disasterDestructionState>ENABLED</disasterDestructionState>
+        <dirtInterval>3</dirtInterval>
+        <timeScale>6.000000</timeScale>
+        <autoSaveInterval>15.000000</autoSaveInterval>
+        <isCrossPlatformSavegame>false</isCrossPlatformSavegame>
+        <initialPlatformName>WIN</initialPlatformName>
+    </settings>
+    <map>
+        <foundHelpIcons>00000000000000000000</foundHelpIcons>
+    </map>
+    <introductionHelp active="false">
+        <shownElements></shownElements>
+        <shownHints></shownHints>
+    </introductionHelp>
+    <statistics>
+        <money>29879</money>
+        <playTime>3080.580566</playTime>
+    </statistics>
+    <mapsSplitShapeFileIds count="1">
+        <id id="0"/>
+    </mapsSplitShapeFileIds>
+    <slotSystem slotUsage="662"/>
+    <mod modName="FS25_UniversalAutoload" title="Universal Autoload" version="1.1.1.0" required="false" fileHash="d3a4cf16524608558fc2359ff4f12b71"/>
+    <mod modName="FS25_BetterContracts" title="Better Contracts" version="1.3.0.7" required="false" fileHash="d998287d523e6fd16e86ad3eca19668e"/>
+    <mod modName="FS25_GreenhouseAutomaticWatering" title="Greenhouse Automatic Watering" version="1.0.0.0" required="false" fileHash="1cfcd02780463b9f8a53f1a813092d75"/>
+    <mod modName="FS25_PowerTools" title="PowerTools" version="1.2.0.0" required="false" fileHash="82cd9f67b055fd3ad6823b5d71d11a6b"/>
+</careerSavegame>

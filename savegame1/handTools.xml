@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<handTools>
+    <handTool filename="data/handTools/mcCulloch/cs410/cs410.xml" uniqueId="HandToola645a87fb6071e5d71b9ac3d8902ced3" farmId="1" age="13.000000"/>
+    <handTool filename="data/handTools/mcCulloch/cs410/cs410.xml" uniqueId="HandToolca62e70d22c32c326e6711ed709a708e" farmId="1" age="12.000000"/>
+    <handTool filename="data/handTools/stihl/ms261/ms261.xml" uniqueId="HandTool2e1e76a3f8ce42a39425542ace570869" farmId="1" age="13.000000">
+        <holder uniqueId="9ldBmGonHM4/eYRP23NSlq3heQhA/OzXg+56F00J4Qs="/>
+    </handTool>
+</handTools>
